@@ -9,6 +9,21 @@
  * always renders. Fill these in to take full control of the curation.
  */
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/pic";
+const ORIGIN = (
+  process.env.NEXT_PUBLIC_SITE_ORIGIN ??
+  (process.env.RAILWAY_PUBLIC_DOMAIN
+    ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}`
+    : process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : process.env.NODE_ENV === "production"
+        ? "https://olik.app"
+        : "http://localhost:3000")
+).replace(/\/$/, "");
+
+/** Absolute URL for a site path, basePath included. */
+export const abs = (path = "/") => `${ORIGIN}${BASE_PATH}${path === "/" ? "" : path}`;
+
 export const site = {
   brand: "OLIK",
   photographer: "Oliver Klein",
@@ -21,16 +36,13 @@ export const site = {
   /** Optional public email shown on the contact page. Leave empty to hide it. */
   email: "",
   /**
-   * Canonical URL. Set NEXT_PUBLIC_SITE_URL once a custom domain is attached.
-   * Until then the host's own public domain is used (Railway or Vercel).
+   * The site is served under a sub-path of the domain, https://olik.app/pic.
+   * Set NEXT_PUBLIC_BASE_PATH="" to serve from the root instead.
+   * NEXT_PUBLIC_SITE_ORIGIN is the bare domain, e.g. https://olik.app.
    */
-  url:
-    process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.RAILWAY_PUBLIC_DOMAIN
-      ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}`
-      : process.env.VERCEL_PROJECT_PRODUCTION_URL
-        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-        : "http://localhost:3000"),
+  basePath: BASE_PATH,
+  origin: ORIGIN,
+  url: `${ORIGIN}${BASE_PATH}`,
   locale: "en",
 } as const;
 

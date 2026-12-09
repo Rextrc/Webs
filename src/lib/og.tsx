@@ -19,7 +19,7 @@ export async function renderOgImage({ photo, title }: { photo?: Photo; title?: s
   if (photo) {
     try {
       const sharp = (await import("sharp")).default;
-      const file = await sharp(path.join(root, "public", photo.src))
+      const file = await sharp(path.join(root, "public", photo.src.slice(site.basePath.length)))
         .resize(OG_SIZE.width, OG_SIZE.height, { fit: "cover", position: "attention" })
         .jpeg({ quality: 82 })
         .toBuffer();

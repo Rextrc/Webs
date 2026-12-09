@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import { InquiryForm } from "@/components/contact/InquiryForm";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeUp } from "@/components/motion/Reveal";
-import { inquiry, site } from "@/content/site";
+import { inquiry, site, abs } from "@/content/site";
 import { categories } from "@/lib/library";
 
 export const metadata: Metadata = {
   title: "Contact",
   description: `Commissions and collaborations with ${site.brand}. Tell ${site.photographer} about your project.`,
-  alternates: { canonical: "/contact" },
+  alternates: { canonical: abs("/contact") },
 };
 
 export default function ContactPage() {

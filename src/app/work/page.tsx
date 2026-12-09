@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { abs } from "@/content/site";
 import { PageHeader } from "@/components/PageHeader";
 import { Photo } from "@/components/media/Photo";
 import { FadeUp } from "@/components/motion/Reveal";
@@ -9,7 +10,7 @@ import { allPhotos, allSeries, categories, getCover, projects, withContext } fro
 export const metadata: Metadata = {
   title: "Work",
   description: "The OLIK archive: photographs and series by Oliver Klein.",
-  alternates: { canonical: "/work" },
+  alternates: { canonical: abs("/work") },
 };
 
 const pad = (n: number) => String(n).padStart(2, "0");

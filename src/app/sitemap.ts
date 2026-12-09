@@ -3,7 +3,7 @@ import { site } from "@/content/site";
 import { getCover, projects } from "@/lib/library";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = site.url.replace(/\/$/, "");
+  const base = site.url;
   const now = new Date();
   const pages: MetadataRoute.Sitemap = [
     { url: `${base}/`, lastModified: now, changeFrequency: "monthly", priority: 1 },
@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.8,
-      images: [`${base}${getCover(p).src}`],
+      images: [`${site.origin}${getCover(p).src}`],
     })),
   ];
 }

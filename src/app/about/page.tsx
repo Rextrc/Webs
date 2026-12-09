@@ -4,13 +4,13 @@ import { PageHeader } from "@/components/PageHeader";
 import { Photo } from "@/components/media/Photo";
 import { Parallax } from "@/components/motion/Parallax";
 import { FadeUp, SplitReveal } from "@/components/motion/Reveal";
-import { about, site } from "@/content/site";
+import { about, site, abs } from "@/content/site";
 import { aboutPhotos, aboutPortrait } from "@/lib/library";
 
 export const metadata: Metadata = {
   title: "About",
   description: `${site.photographer} is the photographer behind ${site.brand}.`,
-  alternates: { canonical: "/about" },
+  alternates: { canonical: abs("/about") },
 };
 
 export default function AboutPage() {

@@ -4,7 +4,7 @@ import { Photo } from "@/components/media/Photo";
 import { FadeUp, SplitReveal } from "@/components/motion/Reveal";
 import { Link } from "@/components/providers/TransitionProvider";
 import { ProjectSequence } from "@/components/work/ProjectSequence";
-import { site } from "@/content/site";
+import { abs, site } from "@/content/site";
 import { getCover, getSeries, projects, withContext } from "@/lib/library";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,12 +26,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: series.title,
     description,
-    alternates: { canonical: `/work/${slug}` },
+    alternates: { canonical: abs(`/work/${slug}`) },
     openGraph: {
       type: "article",
       title: `${series.title}. ${site.brand}`,
       description,
-      url: `/work/${slug}`,
+      url: abs(`/work/${slug}`),
       images: [{ url: cover.src, width: cover.width, height: cover.height, alt: cover.alt }],
     },
     twitter: { card: "summary_large_image", images: [cover.src] },

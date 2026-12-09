@@ -6,7 +6,7 @@ import { Header } from "@/components/layout/Header";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { MotionPreferences } from "@/components/providers/MotionPreferences";
 import { TransitionProvider } from "@/components/providers/TransitionProvider";
-import { site } from "@/content/site";
+import { abs, site } from "@/content/site";
 import "./globals.css";
 
 const sans = localFont({
@@ -26,7 +26,7 @@ const serif = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  metadataBase: new URL(site.origin),
   title: {
     default: `${site.brand}. Photography by ${site.photographer}`,
     template: `%s. ${site.brand}`,
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
   authors: [{ name: site.photographer }],
   creator: site.photographer,
   keywords: [site.brand, site.photographer, "photography", "photographer", "portfolio"],
-  alternates: { canonical: "/" },
+  alternates: { canonical: abs("/") },
   openGraph: {
     type: "website",
     siteName: site.brand,
     locale: "en_US",
-    url: "/",
+    url: abs("/"),
     title: `${site.brand}. Photography by ${site.photographer}`,
     description: site.description,
   },

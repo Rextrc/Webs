@@ -6,13 +6,13 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${site.brand}. Photography by ${site.photographer}`,
     short_name: site.brand,
     description: site.description,
-    start_url: "/",
+    start_url: `${site.basePath}/`,
     display: "standalone",
     background_color: "#0a0a09",
     theme_color: "#0a0a09",
     icons: [
-      { src: "/icon.svg", type: "image/svg+xml", sizes: "any" },
-      { src: "/apple-icon", type: "image/png", sizes: "180x180" },
+      { src: `${site.basePath}/icon.svg`, type: "image/svg+xml", sizes: "any" },
+      { src: `${site.basePath}/apple-icon`, type: "image/png", sizes: "180x180" },
     ],
   };
 }

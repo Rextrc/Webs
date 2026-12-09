@@ -1,5 +1,5 @@
 import data from "@/content/library.json";
-import { homepage, about } from "@/content/site";
+import { homepage, about, site } from "@/content/site";
 
 export type Photo = {
   id: string;
@@ -36,6 +36,8 @@ export const allSeries: Series[] = library.series.map((series) => ({
   ...series,
   photos: series.photos.map((photo) => ({
     ...photo,
+    // next/image needs the basePath in front of local sources.
+    src: `${site.basePath}${photo.src}`,
     alt: photo.alt || describePhoto(photo, series),
   })),
 }));

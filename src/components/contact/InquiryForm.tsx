@@ -46,7 +46,7 @@ export function InquiryForm({ shootTypes, budgets }: { shootTypes: string[]; bud
     setStatus({ kind: "sending" });
     const company = (formRef.current?.elements.namedItem("company") as HTMLInputElement | null)?.value ?? "";
     try {
-      const res = await fetch("/api/inquiry", {
+      const res = await fetch(`${site.basePath}/api/inquiry`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...check.data, company, startedAt: startedAt.current || Date.now() - 10_000 }),
