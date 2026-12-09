@@ -7,7 +7,7 @@ import type { Photo as PhotoData } from "@/lib/library";
 
 export function Intro({ photo }: { photo?: PhotoData }) {
   const { lead, body } = homepage.intro;
-  const name = site.photographer;
+  const name = "cars";
   const at = lead.indexOf(name);
   const segments =
     at >= 0

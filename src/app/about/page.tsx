@@ -9,7 +9,7 @@ import { aboutPhotos, aboutPortrait } from "@/lib/library";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `${site.photographer} is the photographer behind ${site.brand}.`,
+  description: `${site.brand} shoots cars.`,
   alternates: { canonical: abs("/about") },
 };
 

@@ -1,6 +1,6 @@
 # OLIK
 
-Portfolio site for OLIK, the photographic practice of Oliver Klein. Instagram: [@olik.visuals](https://www.instagram.com/olik.visuals/).
+Portfolio site for OLIK, car photographer olik. Instagram: [@olik.visuals](https://www.instagram.com/olik.visuals/).
 
 Next.js 16 (App Router), TypeScript, Tailwind CSS 4, Framer Motion, Lenis, `next/image`.
 

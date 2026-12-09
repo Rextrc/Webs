@@ -32,7 +32,7 @@ export function Footer() {
       </div>
 
       <div className="mt-16 flex flex-col gap-2 py-6 text-stone sm:flex-row sm:items-center sm:justify-between">
-        <p className="eyebrow">© {year} {site.brand}. All photographs by {site.photographer}.</p>
+        <p className="eyebrow">© {year} {site.brand}.</p>
         <p className="eyebrow">All rights reserved</p>
       </div>
     </footer>

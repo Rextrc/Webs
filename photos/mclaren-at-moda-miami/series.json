@@ -1,5 +1,5 @@
 {
-  "title": "McLaren at Moda Miami",
+  "title": "McLaren P1",
   "category": "McLaren",
   "year": "2025",
   "summary": "",
@@ -12,10 +12,10 @@
   ],
   "photos": {
     "01.jpg": {
-      "alt": "McLaren at Moda Miami, photograph 1"
+      "alt": "McLaren P1, photograph 1"
     },
     "02.jpg": {
-      "alt": "McLaren at Moda Miami, photograph 2"
+      "alt": "McLaren P1, photograph 2"
     }
   },
   "cover": "02.jpg"

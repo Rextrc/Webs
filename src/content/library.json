@@ -3,7 +3,7 @@
   "series": [
     {
       "slug": "mclaren-miami",
-      "title": "McLaren, Miami",
+      "title": "McLaren",
       "category": "McLaren",
       "year": "2026",
       "location": "",
@@ -21,7 +21,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoSABgAPtFQpEuoJCOhsBgMAQAaCWUAyNQQ7Uesd29aPmFdTcSPa6towAD+6unLGBec8FcF9xY/TDm9/WzQMK3tAMuNbnFC1plGsrIb6Y3n+E2zbU+OUrbzBa2VlC1BCpAv3VfIOR6RYTqCfw4qeh8zfKJjjyhsek9/Z9qWfKG+LDz24iEQtjXIKUD9JgJhxmZQAA==",
           "color": "#b8b8a8",
           "bytes": 506139,
-          "alt": "McLaren, Miami, photograph 1",
+          "alt": "McLaren, photograph 1",
           "caption": "",
           "category": "McLaren"
         },
@@ -34,7 +34,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADQBACdASoSABgAPtFepE6oJSMiKAqpABoJZQDGQA9rijxydAnrAHMpwfc228NyAADNnWudN5R917N4LnJ+8IW3MGi1lJxjEVso/6B4JXPHBn54MuSHggcneoGr5RnhP+29nigwRJSyyePkPO4FjR6Szlg9hN7URagLh4oK14H4XeXHCO+9X9npmkj30I5D+fUC32ZHg35L7cmTssgAAA==",
           "color": "#f8f8f8",
           "bytes": 375154,
-          "alt": "McLaren, Miami, photograph 2",
+          "alt": "McLaren, photograph 2",
           "caption": "",
           "category": "McLaren"
         },
@@ -47,7 +47,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoSABgAPtFcpU6oJSMiKAqpABoJYwDG9A3hW48vD3RIGGlncvAWJ501lkwAAPv0oPlow2NL/6KgQ/Hg0T2MbnA4l0vyE7rdGNp/bGks+fI24T3PeGIF+sd2DdhMFhfGKYQ6BNn0ZTs1duSbBMbqY8tGDETK/gnYa5RorkBgE5e2Wj0WgkFSlk82g0x60JzTmZCt4Ix7QD5Wqa+lBXXWTD6zdNtJsrz14EQTzAqAAAA=",
           "color": "#c8c8c8",
           "bytes": 486343,
-          "alt": "McLaren, Miami, photograph 3",
+          "alt": "McLaren, photograph 3",
           "caption": "",
           "category": "McLaren"
         },
@@ -60,7 +60,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABwBQCdASoSABgAPtFgqE+oJSOiKAgBABoJYwDA3dwAel+9wtS/tiYJkx5mnR//kqfOemwAAP7qhY3YDavflLEs/eY92H2LGDt3WOBrolT4MdqgpgnQ2WLFPHN30dlnqUW8Wgp7xza2KEkThFsFhVqe2i0tc4zyhGVZsjZauTzmlv90S3cMOjHzq1R10ZdOefGlVdM16m8/bi6mF0kjFIn6iN01cP7dKaKEUhavsKVNK3qpJOLGmAgA",
           "color": "#d8d8d8",
           "bytes": 450104,
-          "alt": "McLaren, Miami, photograph 4",
+          "alt": "McLaren, photograph 4",
           "caption": "",
           "category": "McLaren"
         },
@@ -73,7 +73,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoSABgAPtFWpkwoJKOiKA1RABoJQBWAAkZRllildtouYOoY6l5AAP7CJel0CJ1E83+s0DlPxP93hjtezpyM3RusvVTSh5Ww85cRs0Ut5e3deIScGU3m+0VaVAOZNJhpd9T+s01T7b4+YOh722zgP44+V7hRHEI+eizIuVIDozcjuHUAAAA=",
           "color": "#080808",
           "bytes": 521105,
-          "alt": "McLaren, Miami, photograph 5",
+          "alt": "McLaren, photograph 5",
           "caption": "",
           "category": "McLaren"
         },
@@ -86,7 +86,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoSABgAPtFepk6oJSMiKAqpABoJZQDMWBI2SCrxr817Z+rOfk/s+YlngAD+yKhS+W9jYF+ig/bMQk5QgDx66x6rI+zqit9hZHA4+XcFIgb/X3wgEJUm2VlTP/sBxPqF/AWdqGDCscaGn8M9PHK/dOKmerYNi/Hz9E2J4GU0b+XlU2qMkBMLiMuYPghLN5/lW9LgBSy1UUAnF8uT7EDT8iuBIAA=",
           "color": "#f8f8f8",
           "bytes": 508028,
-          "alt": "McLaren, Miami, photograph 6",
+          "alt": "McLaren, photograph 6",
           "caption": "",
           "category": "McLaren"
         },
@@ -99,7 +99,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBQCdASoSABgAPtFcpk4oJSOiKAqpABoJZABVfzgACWwe9x4gE9RVNyK9Ynzk5259GIyAAP7WdDlr6/Mu8nkG2Li6Wf8n5xPh9O1lKbR3uZHBaKymz+yWHEcBL2si1mtIKJR4KxpjeG9iP9mC9YszQQN1u4r+KV3Nz1C+xHbncfjaJbKOieHMvIV7CngijQRY9DP+03X2QIVWbtbED6CE2kKBqcQxluiDD6SB3mpTGBBtuOYmKzKIh971pX97TSZLr26gvEKQ2NN6ZtVDTZD9PgAAAA==",
           "color": "#080808",
           "bytes": 768976,
-          "alt": "McLaren, Miami, photograph 7",
+          "alt": "McLaren, photograph 7",
           "caption": "",
           "category": "McLaren"
         },
@@ -112,7 +112,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoSABgAPtFgqE+oJSOiKAgBABoJZwDI1YvqcNyRP2sdVzF43BboOgqHehvnoDnAAP72EEKc1YlmcAt0vvrs71Jn0ZEpmjSzlI1Z4Sv5/gwZmxhn/hEWTNZWqFDpDs9YKkVBvnKy8ALu0FIRYrfGeHy+MvGImMcdW5s9On4JOkfFm2qCVexQC7rYIw0vIyaU3GoXRoZ60TIB4eMs9lSLFhWqt0F144yeFbQr9bm6sI/hh7lkRLtLi1OdkyPyTyAA",
           "color": "#f8f8f8",
           "bytes": 608520,
-          "alt": "McLaren, Miami, photograph 8",
+          "alt": "McLaren, photograph 8",
           "caption": "",
           "category": "McLaren"
         }
@@ -120,7 +120,7 @@
     },
     {
       "slug": "992-gt3-rs-wing-out",
-      "title": "992 GT3 RS, Wing Out",
+      "title": "Porsche 992 GT3 RS, Blue",
       "category": "Porsche",
       "year": "2026",
       "location": "",
@@ -138,7 +138,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBACdASoTABgAPtFUokuoJKMhsAgBABoJaACxHxgCnmR9pwvLGpfVE1cX8HWAAP38S5DWzUqJs0914i6EsIKW+YFdjBA/ejvM2bdRYbrVAZJXS87tt45GNvemUtGCw6+Ziuh7ItqZM0AjEbiCNFolsi+rX2W4hhx4xec0x0drWUHJDTgsw87T517wAGoSv6J0TpfAKaWXxBxQMlXMJpn8Dn9bruSnJ8AWX/QNJzGvtOVkBemQAA==",
           "color": "#c8d8d8",
           "bytes": 183047,
-          "alt": "992 GT3 RS, Wing Out, photograph 1",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 1",
           "caption": "",
           "category": "Porsche"
         },
@@ -151,7 +151,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBACdASoTABgAPsVIoEuno6Mht/qoAPAYiWgAtOgeThlWn6jra4uFWJsEw3gAAP7oTT+uVs5Brw71pZDUjbsep2TCEiSQYUEUbGf5Iia1r9WIxlUXHX1kBiKwe+UbS5q1fFGyBXePIxfKIG0Bw4ZPcfcUHYrsTXe4VAwQ2wd4GWZVsexvD5d9mOwEKq3A42QOApXDYVOeodrP8QX3y7usP45FOdgepXFYAA==",
           "color": "#d8e8f8",
           "bytes": 171069,
-          "alt": "992 GT3 RS, Wing Out, photograph 2",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 2",
           "caption": "",
           "category": "Porsche"
         },
@@ -164,7 +164,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAABwBgCdASoTABgAPtFgqE+oJSOiKAgBABoJZACdMt7BSvQHW3IjhOY5M15cufZ+shZXeAqe+bWdPHHTnAAA/uX26soD7Wsyid8efT7NKRRFBlUUPxmBvqKZXhK9xPAVmAMC5puIejInX4AvHTrdirnlmiN4MV+26WGMoEN4gC3xKMn94gIw2Q3BUPEQ0q+3JQtvOnddNOmRpDGjMOOP7tmbeToG+BxiNFr5Yw4Jmp5wB/ljsLXwMCpss6zXW+J8ShVULRu15D4z39wz8qsNSFMv57WK8m35e2sXdy8G5K08GXm29AWh2tGd4UnEUw732xFwOPJJ/+qL9RM1v95BRLawTBY4GxcxFJKgoqQBYJ4mLT3zgAA=",
           "color": "#080808",
           "bytes": 356640,
-          "alt": "992 GT3 RS, Wing Out, photograph 3",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 3",
           "caption": "",
           "category": "Porsche"
         },
@@ -177,7 +177,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAADwBgCdASoTABgAPtFYpE0oJSMiKA1RABoJaACdLqS4zHPZ6YBvMJXs+8wg8t66N63GxyStxAQs5Wt3Ff8I9mIAAP7ZqRXv2qWd9TMWgqqhVz03ptO57vivOunEYPALvvwisU6g4Pwu5z8DhwjefORr2EE8C+6NUqkTNHaVvzEtnCmENfEhPTevD+0sMTACkR1zXDdWl2U+O2ZTRwcV6/d7MKo2dewuw4MB23elDlT3hqdeI4VF6/O7Z4xfpsYMhl1mu4tfuqWsS+UBw3q57h0uB4+KUz8jynaf8oMEKb61aSBC9tQFMvETSrhzdokdqLjrAqtWVsPD/sxTr/73LAwfbnAmBbtMX3//Yu/A23lxptRPeP4+QAAA",
           "color": "#080808",
           "bytes": 301311,
-          "alt": "992 GT3 RS, Wing Out, photograph 4",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 4",
           "caption": "",
           "category": "Porsche"
         },
@@ -190,7 +190,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwBACdASoTABgAPsVSpEunpSQhsAwA8BiJYgCxH47DVROfC78XsrKckFMqiMHROAAA/vAYXaaBQ8zRw2RQRAnoYo634jbpq0Yr3aeY+qdTNhfl0oeNDYF1edXP05Q/ppRv0cGaDcIAjiJBzx4mtPTcdfTZ76e4t84I1KYRID5bLDJoJ/WRaLyXqovdLOm6/VaYEOW+IQH/6jRdYA5mlcEGTqh+dYoAAAA=",
           "color": "#f8f8f8",
           "bytes": 193599,
-          "alt": "992 GT3 RS, Wing Out, photograph 5",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 5",
           "caption": "",
           "category": "Porsche"
         },
@@ -203,7 +203,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAADQBQCdASoTABgAPtFeqE+oJKOiKAgBABoJZACdMuuehn/G9FYGDMz83b1GWH7yIGmKXmxcs1OgAP7tsP2wQS9L4qX1KomXxacWQ54Hjnnfd+lltzrTfJBv4hskUAG9KIgkx395HCDKU55g+BwXSz+RWojW3b1SQZqicf3MkkEHvRZrYrEl4dvqErvPiYU+ZVYFkfwFfFGMLQbIbemFB1YtnESpnyLQaZqXW820u1Rdu72jV2Hv9tbZSRELfRkLzkhPMB8gmO+f5zU+6ppTUSEVa+3NOSWL6YNhEARQKktUvZO1D5Gg4bH67zFJb0q5+Nz0dLhDVTytGGMAAAA=",
           "color": "#f8f8f8",
           "bytes": 397644,
-          "alt": "992 GT3 RS, Wing Out, photograph 6",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 6",
           "caption": "",
           "category": "Porsche"
         },
@@ -216,7 +216,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBACdASoTABgAPtFUokuoJKMhsAgBABoJaACxHxgCnmR9pwvLGpfVE1cX8HWAAP38S5DWzUqJs0914i6EsIKW+YFdjBA/ejvM2bdRYbrVAZJXS87tt45GNvemUtGCw6+Ziuh7ItqZM0AjEbiCNFolsi+rX2W4hhx4xec0x0drWUHJDTgsw87T517wAGoSv6J0TpfAKaWXxBxQMlXMJpn8Dn9bruSnJ8AWX/QNJzGvtOVkBemQAA==",
           "color": "#c8d8d8",
           "bytes": 183047,
-          "alt": "992 GT3 RS, Wing Out, photograph 7",
+          "alt": "Porsche 992 GT3 RS, Blue, photograph 7",
           "caption": "",
           "category": "Porsche"
         }
@@ -224,7 +224,7 @@
     },
     {
       "slug": "mercedes-cla-45",
-      "title": "Mercedes CLA 45",
+      "title": "Mercedes-AMG CLA 45",
       "category": "Mercedes-AMG",
       "year": "2026",
       "location": "",
@@ -242,7 +242,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwBACdASoTABgAPtFWokuoJKMhsAgBABoJZQDJECIj7Lglze9sZdyHKWDsBhyAAP7Uk4fixhzm1MZIOXSlz4NCMZsAqBNuKMhEwRyb4FuHKKUX+kR4IMPyKjTVjUpjD5yyG4gvw1mv2p4BOcGWFXzCFApvkkoAAAA=",
           "color": "#d8d8d8",
           "bytes": 146781,
-          "alt": "Mercedes CLA 45, photograph 1",
+          "alt": "Mercedes-AMG CLA 45, photograph 1",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -255,7 +255,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAAAQBQCdASoTABgAPtFgqE+oJSOiKAgBABoJQBUesZUJh++YjrxIHt2BRoELpSt9v2AAAP6WwfxM1WgtoTjYsSrfh1Blq/sYvM5oFy14HlBaAE3/eSvF8JahkUUWP39YN30+aFYv2Ea1pfbt4XhaVtyIik7wUhsN2wH0Rzs8Pk5vcE4nWtBCJmoipIJtEWJeWVSkhu8eWRa/JBZkmoyNEPuEOfvrzxk1RO0nt9Cn9AayIpo1tB5h5eWlggkbG2xvdnlX1Depie+ngeagHZcU0AAA",
           "color": "#787868",
           "bytes": 376285,
-          "alt": "Mercedes CLA 45, photograph 2",
+          "alt": "Mercedes-AMG CLA 45, photograph 2",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -268,7 +268,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAQBQCdASoTABgAPtFgqU+oJSOiKAgBABoJZQDBzdwLgYOCJD2z1q3YpS+W5I9+laNwAP704yM5t1fWqwZJCTTsmDSnc0J4Hmi9mTvHrEHa3/rux5eJf29hxFsle+TtSuBfRDcFZFB6PewL7zB15jqsvoCVif9pBTWWz9LIczTxz6CunHIYhh+DODNSBn023fKrrtGSjn+HpcM1Wc1ei82vOOPWXxHs1J3/kCTl+3LxbKJBZD8Ib7gTGDG1BeHjm3eIDHAAAAAAAA==",
           "color": "#f8f8f8",
           "bytes": 309556,
-          "alt": "Mercedes CLA 45, photograph 3",
+          "alt": "Mercedes-AMG CLA 45, photograph 3",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -281,7 +281,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoTABgAPtFSo0uoJKMhsBgMAQAaCWUAyNQQ8IZSWCaQmyOlbyYWpLE+AAD+9gYU7eVmbMV1WNeh7JkW85od7W1Wv6R1v7QXpEYANs1bdmNC8OscLteM5uUO278nWNbBsgOKJp7LN9gVaWAnHdx6VymMBTNsnwseqQRygYW55cCoyHKZWOs3mAXMEuhYdBGOnAcAAA==",
           "color": "#f8f8f8",
           "bytes": 281796,
-          "alt": "Mercedes CLA 45, photograph 4",
+          "alt": "Mercedes-AMG CLA 45, photograph 4",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -294,7 +294,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBACdASoTABgAPtFUpE2oJCMiMBgIAQAaCWUAwNwQ732lEofBwZ7GNb1cVOQykAAA/vYJt86FxfXSXJM8hCZgXSrK4wu8j8HvWYAcXuohq813pbrQ91acejh1jHAkTdyBpbBnwL5ir//52ZaYlyHAd/R0RCckpvZmkaqhX68DPY3YThemWslMENvwScKygn21aVEYIbHKde/vwv+2/2l6bt+ZqP/BlagAAA==",
           "color": "#f8f8f8",
           "bytes": 285485,
-          "alt": "Mercedes CLA 45, photograph 5",
+          "alt": "Mercedes-AMG CLA 45, photograph 5",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -307,7 +307,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoTABgAPtFcpEyoJaOiMBgIAQAaCWMAxnwQ8ABrsO3AiHqvfvdECuaQAP70zO2FTaHlRfsRE4xFCk3DCqDEi4ljbCUr6X4F6eUt++IKvTO6m4g3XsiXwCOdcCuate36G00n+0fX5ax2LnbRaqHH9Ldc6H6MQM5VnFi9HoiBtS1l79IspqO2NRqnJbudyGZfBKFRT/TntrhgS/hp97skMTT5+ocpzSoAAAA=",
           "color": "#f8f8f8",
           "bytes": 216593,
-          "alt": "Mercedes CLA 45, photograph 6",
+          "alt": "Mercedes-AMG CLA 45, photograph 6",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -320,7 +320,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASoTABgAPtFeo0yoJaMiMBgIAQAaCWUAvzgQ7578Z8dWxEScP3Hx6KG9VgS6UpgA/vTRyJ458nGQOXaIyvPu6TWiMJK4BsTsoICl99qVYGTTywHP4YygO2ricGzciBX0o1o1cW17AVWF923kJuGnVwdrxUyxLzl4Hswo+2jrWBZSlqCBglp4aJQAuf7Wz5M01Lk7/qYA",
           "color": "#f8f8f8",
           "bytes": 192141,
-          "alt": "Mercedes CLA 45, photograph 7",
+          "alt": "Mercedes-AMG CLA 45, photograph 7",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -333,7 +333,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADQBACdASoTABgAPtFap04oJKOiKAqpABoJQBYd5YAWok9dEJ+HnSr2ch9fiyXXgAD7XLo42O7wSUsj6IxIbQg+bdWOj4259ru9UY21eyxmoCmcj4Sy96XZkqoNEozDHu4ri/5yqIpccvCe+xlSJ7Iv73xRiatEO0QqATYjOx6ZSg6sUavTMiimNbgxqikRSBTwoobMBVQZhMqx3aPy5epYr1mlkHTYKPdRpvZ2u7gma1rnS5ccTmEPaXbUNvCdUUwmDHnV6wbYiqdRl0j/AAAA",
           "color": "#181818",
           "bytes": 311578,
-          "alt": "Mercedes CLA 45, photograph 8",
+          "alt": "Mercedes-AMG CLA 45, photograph 8",
           "caption": "",
           "category": "Mercedes-AMG"
         }
@@ -341,7 +341,7 @@
     },
     {
       "slug": "amg-c63-s-super-bowl-week",
-      "title": "AMG C63 S, Super Bowl Week",
+      "title": "Mercedes-AMG C63 S",
       "category": "Mercedes-AMG",
       "year": "2026",
       "location": "",
@@ -359,7 +359,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABwBQCdASoTABgAPtFepk6oJSMiKAqpABoJZgDCgYvx8AC3umsHRnoDuQskn424Jyv6okYgAP4GH8egTkObDOTKP3EUNflVOwZ6+Sdk2gY6rX51qaZNPa/t2kIhwYbcIURqPde+ln5c5urVR+zQ3jqtQTiaYOFCz2DJeVchLzWQh5ep6u8T3SIeN9GcKyyfy7Vq64owdOGoCoRfLIp+/D4kXBRFzLfZf/Qbs+bfSQ/RjN+43YUGDkPRvaKmmLMntjGsTDKJGo7mlnJlTmQ/z1vEQ5gg9w14AAA=",
           "color": "#f8f8f8",
           "bytes": 355973,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 1",
+          "alt": "Mercedes-AMG C63 S, photograph 1",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -372,7 +372,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBQCdASoTABgAPtFepk4oJSMiKAqpABoJYwCw7YxscLHnEGGeydlldRrf27YchdEJETvIAP7x1MRp85VdQTyO126r0FgfNuPwzMKRxof+h6gm1LK+blR9JIga8mFlAy77sSYZj4jVF3sWveiOGORM1LyO0n4QuYvA7b5JxQ43HjY8M3xqoT5VkC5I9FCnGDhLMqlEDdQ4zVr1+PlLEVy+o4LLf50rAcfMZkPf43sAjTrh02j57Yjs6rG/2GjD1TfAAA==",
           "color": "#f8f8f8",
           "bytes": 325662,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 2",
+          "alt": "Mercedes-AMG C63 S, photograph 2",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -385,7 +385,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAADwBACdASoTABgAPtFap04oJKOiKAqpABoJQBjIMZZOFqp6nJW7lmm3PTL/LCKHMywA/vTLsterVyjEWnRMYz/PszNDj+r4a76vm9mDTj8Hjm1tnWw7idhZZmQF4sKwy6Y42NX1W3RPdggcs9UTzC7fPcC6KhO/fZo9SzXR583pmKmM71i3YcPcZv1b3+bZwyOetHKMcP6si+4iK3JxHtZhbi3fB/PndUUzFl9Uu3xQlva1665ltAAA",
           "color": "#f8f8f8",
           "bytes": 135003,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 3",
+          "alt": "Mercedes-AMG C63 S, photograph 3",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -398,7 +398,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBACdASoTABgAPsFMnkunpCKht/qoAPAYCWIAs4AhzcbBV+p2RmryGfDNaOMAAP73CJKo6vYH2YVH2XszHpV3whsyb3u9mvi8hnZCFVyTPb18NwtGViSPoWwiNGBSYxwOk2vnk7EC+bqzpBM5l+/CkpNV76uQT9kWDzcoNXH7g7kmHH2NtdSXCZ/AWFhcxAXXZDqpqZ0zbLZB4Cy8T5rhW2nw9a2vEY9Ql0x7xk15AAAA",
           "color": "#f8f8f8",
           "bytes": 176892,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 4",
+          "alt": "Mercedes-AMG C63 S, photograph 4",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -411,7 +411,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABQBQCdASoTABgAPtFWpE2oJCMiMBgIAQAaCWIAtPn/4tmg32yGblqPPzVj2t5oxxVcPEAA/vTONcmTltQs5xvINH4hfQjusTCTfISUXQyJCY2m209kdiLEYKg4peLNnXAcJ1MEMp83+q2vd67s8h3j72+1qchx51wq7qcRqCy8y0sBUhvG6Uzlc3bY+fxkt8//oXD8K6Eg4PqzAuM2gd+TryoT2tz597rrciHNgPPfxBE6lUR/OcSSnLHvg6G6cCz7fWJQHXMPINlEoI1gAA==",
           "color": "#f8f8f8",
           "bytes": 269992,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 5",
+          "alt": "Mercedes-AMG C63 S, photograph 5",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -424,7 +424,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBQCdASoTABgAPtFepk6oJSOiKAqpABoJQBjIMZUsP+5Pjl2Gu3xyblN70y3MnjcGgAD++MgbbbkNicfyQnKwRsk7C+P5lLSnh8ZjnYqPld0fZ9cmCIoaNgLVZ2XwGIwDudpp/lQihlJSAvPTuzgAfKjYMBQBbfI0Rs/eG3ggRzCxYEoQ66H5Ggfu9GcWcW4SFq0DM3oKkpvubbN3s6uxzb3Cr+93kEocVgAsbtpZAAFhJ+jAAA==",
           "color": "#f8f8f8",
           "bytes": 160150,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 6",
+          "alt": "Mercedes-AMG C63 S, photograph 6",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -437,7 +437,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBQCdASoTABgAPsVOokunpCMisAwA8BiJZwDGQywTogrT8EsZfrpxYDtvTLm0pDWgfgAA/udAmrq6JbflOVdTf6ct0J9SBF3bPPhpHXgvg7lFkx8LSAluExkXEH+/N3EKkYEZYfdDqtAsiXS6PVh04WG7UnIOtGX1MSijLHljbsQyVj1OFysUkp+pVvDDRB5/MbJC7houbRrOlGB6sybzA3/QF83mgAA=",
           "color": "#b8c8c8",
           "bytes": 230437,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 7",
+          "alt": "Mercedes-AMG C63 S, photograph 7",
           "caption": "",
           "category": "Mercedes-AMG"
         },
@@ -450,7 +450,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAABQBQCdASoTABgAPtFWpU0oJCOiMBgIAQAaCWUAxNmLaG+jLXu3XZO6uLaCchkwOtuPAAAA/vN4XaNFmLB2Z+ejbXF9fQp/eXvIdHmlZ4iKb1c/sHrI1MvylQwK8U1p4eAa9IFHsCdUkg3Z19LLVW0HtkB/r7jxPV0J/RF17S4u/lrwQgJgJlGlGAzPFnl7Jtgzftssqo0oJ2L7D9ZfXB01B+iKW/1pee9V/b5WWtABDp+apfgSv7xJiNdk7KIZjmB6DB+I5IcC8sVYtMZAs6c4AAA=",
           "color": "#f8f8f8",
           "bytes": 307273,
-          "alt": "AMG C63 S, Super Bowl Week, photograph 8",
+          "alt": "Mercedes-AMG C63 S, photograph 8",
           "caption": "",
           "category": "Mercedes-AMG"
         }
@@ -458,7 +458,7 @@
     },
     {
       "slug": "carrera-rs-vintage-porsche",
-      "title": "Carrera RS, Vintage Porsche",
+      "title": "Porsche Carrera RS",
       "category": "Porsche",
       "year": "2025",
       "location": "",
@@ -476,7 +476,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABQBQCdASoTABgAPtFcpk6oJKMiKAqpABoJbADA3BEdvgxzq6jUoHBmXd6aMHBCgE+vMgAA/vCTScVaEad+oeKu1oamvQOzSFIokKgQzorW97REJDcP2kCW3RBKO95NZZDaM0fBR+LVaELv/kufuIPr7DSwCQCXYO9XhIJF/zyrj+Xi0fBfOIjK1iNTsHyQVDzi8AN3rv5ygzcdjLnG+advuuV6xfjdWvgplnfVfLZgdl05mZ9mGgAA",
           "color": "#f8f8e8",
           "bytes": 213266,
-          "alt": "Carrera RS, Vintage Porsche, photograph 1",
+          "alt": "Porsche Carrera RS, photograph 1",
           "caption": "",
           "category": "Porsche"
         },
@@ -489,7 +489,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBQCdASoTABgAPtFepE6oJSMiKAqpABoJbAC/OBEZ1mq95n02k6XlIvyGV2YN2AEJ9vQAAP7e3wRK68I9NlmoRR05qCVnHEcha9JNl2MWQ+wyjJfLaYKiZjefelAZtO+rOdnMIcYkJ1sFcK5Mu/hstKo34+YPcJu51+3N8KHKCyLmvXCnjzwPqJ87D3slyNrqu+7riZLdo5Dz2cl5yvz80iGkb2QjWRxb0K0Nqq9wdLYpMb8AAA==",
           "color": "#d8d8d8",
           "bytes": 287040,
-          "alt": "Carrera RS, Vintage Porsche, photograph 2",
+          "alt": "Porsche Carrera RS, photograph 2",
           "caption": "",
           "category": "Porsche"
         },
@@ -502,7 +502,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoTABgAPtFepU6oJSMiKAqpABoJbACuHAn42wxGAymYxw5VKMbtxjecAAD8dLzJe9lsJmVl232fpkmanp5jZgUaiqg31XyCron+Cx3CtS8cYQaz2MqVSwLx+m8RhhKf5nEcnvw146v1DPB/l9vKP6cok35yc2/6vUhtWsVjhkU2y9LVZLj/UCX8uqSpxNMxx3lH1xshEah4NIyfszx/zAYD0Mb2ppCitUqO7akdtXeAAA==",
           "color": "#686868",
           "bytes": 217162,
-          "alt": "Carrera RS, Vintage Porsche, photograph 3",
+          "alt": "Porsche Carrera RS, photograph 3",
           "caption": "",
           "category": "Porsche"
         },
@@ -515,7 +515,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADwBQCdASoTABgAPtFao00oJSMiKA1RABoJbAC4PBLwEeGVJb27v9BQLQJdBNoWjiToT95X77DYQAD+6y+O+yBDaRu9a3oP0djc5QWvYorp8SVS+nzuA725X6/zdZA0EXHsziteICr5nglG6utsDC4pN/Oak5+hABM1LMb62ZQHpCV0Bf2s1LoIFjFGf7o/x22EyFhN53BZuOXJLBsxoAnZ8AGpGV3FEuMyuFW6a5RpGR2JLR/hmylRa8qOkaXr0vu3YEQkAAA=",
           "color": "#585858",
           "bytes": 289744,
-          "alt": "Carrera RS, Vintage Porsche, photograph 4",
+          "alt": "Porsche Carrera RS, photograph 4",
           "caption": "",
           "category": "Porsche"
         },
@@ -528,7 +528,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAAAwBQCdASoTABgAPtFapE0oJSMiKA1RABoJQAB8YB7PkhHZSrcqtXy53CFjgTO8EA2TMAD+8ZLnqbq6RjWecDCZaq1MpnlBw2EgoqK5dNmENG++RkqXt7iCX9OQs3boTiKqCHqt+MpXDsR5MozqrpPBRiS1xwUfWD6VfSsuwaH+9affYGheK6h9AMYTLkXns+PkZ/2FKb+MJ8cqf/PNyqkN2R/cg//mzQhMmYRzIpax7+ssyNW3k/rz0kk77g2ULJ9x4mpNG5fBPzSjgBGOHMCkkIurtSoAAAA=",
           "color": "#080808",
           "bytes": 208395,
-          "alt": "Carrera RS, Vintage Porsche, photograph 5",
+          "alt": "Porsche Carrera RS, photograph 5",
           "caption": "",
           "category": "Porsche"
         },
@@ -541,7 +541,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADQBQCdASoTABgAPtFgqE+oJSOiKAgBABoJZwDKuAgOWeRv8HipPWc03VTaH/U3h4G6T/jQ7POAAP7XOPtfX17c4GuB3fWumPCLLuRBAfzNfknai9hztysdvgd0X3zMbknF1JyVz+NVQDT6+obwx442ZG+rJPagnLK2Wfurj0OvaWkh4sPB8mjuu3QWNGFeuzjudtN3nHsNDeqCuUeHjt/qEEfeeCFwx18+7Or886m0iTaBnyH0gmV4UTzyRngHWOaHQbz3Qd1dthVV2tJ+AAAA",
           "color": "#080808",
           "bytes": 203320,
-          "alt": "Carrera RS, Vintage Porsche, photograph 6",
+          "alt": "Porsche Carrera RS, photograph 6",
           "caption": "",
           "category": "Porsche"
         },
@@ -554,7 +554,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAABQBgCdASoTABgAPtFcp04oJSOiKAqpABoJbACxG7F6AngDeOwGMaO3ePIMHXvYrRr7GyS7Oi+sGoNoAAD+8tnLHqaOcbYCcac7IKt2aF8MhC6ld25326YQDgQP9VAWxHePPeJA6R/5pOAd5I6zBSf8Xp/1r1Gb/3Yb8gM4GdcoWT+d9szQejjC2AxqnD4VyYWNvHIQ4JNEuOEGcNLIMyu3SeaAp6oYbaiNd1+WmKaF+KKnxpLvJE8gS5jIv0b77pCBbVcQ/1IhppO19bhmQy2AAAA=",
           "color": "#f80808",
           "bytes": 227927,
-          "alt": "Carrera RS, Vintage Porsche, photograph 7",
+          "alt": "Porsche Carrera RS, photograph 7",
           "caption": "",
           "category": "Porsche"
         },
@@ -567,7 +567,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAAAwBgCdASoTABgAPtFWpk2oJCOiMBgIAQAaCWwAnTKEfDiBtGgDCNThj9cnvqqA52sFDfcq5Mux06+2AP6+GOl2QFero7sylEzoFU4YSlPlhqFzs3Tjf/iV8W1UuWoZf02R2TI8gn3QjQEWKzD43tzD6cgI17bSx3q/g2g2XY9S99eAXGV+XqIT5dH6pVOZArUYBl9w7sqNc9rZQXz1S1bXCMwusf5ksjoJUEzpX/CqOOOH5od8ZGA7xwaltxXfpfxQW4n42Q6NU5WTP9fnZcGYbP0sX+cu+Yekj6Pp1kSkWL4AAAA=",
           "color": "#d80818",
           "bytes": 235016,
-          "alt": "Carrera RS, Vintage Porsche, photograph 8",
+          "alt": "Porsche Carrera RS, photograph 8",
           "caption": "",
           "category": "Porsche"
         },
@@ -580,7 +580,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABwBQCdASoTABgAPtFao02oJSMiKA1RABoJZwDGBBI2RnVTe2/6tOOxhrZQ/nbsLEtGkNYgAP2qNKypqngqzMiCmOKXNksDoWxoMxYQzNGyzZeCXTDuPjPw/we562lTOH2po2lXQJBNwTfM1Iv1PszWKorWOPhDpk56FnJoXEyfvhAGg5z4eSs86BP/ceaJqMF7PofCTeNM4+DLwBsuBq/xZEO9pfg16CNL+yIVr9zU260vCYqCAAAA",
           "color": "#181818",
           "bytes": 193888,
-          "alt": "Carrera RS, Vintage Porsche, photograph 9",
+          "alt": "Porsche Carrera RS, photograph 9",
           "caption": "",
           "category": "Porsche"
         }
@@ -848,7 +848,7 @@
     },
     {
       "slug": "bmw-g80-m3-competition",
-      "title": "BMW G80 M3 Competition",
+      "title": "BMW M3 Competition",
       "category": "BMW",
       "year": "2025",
       "location": "",
@@ -866,7 +866,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBACdASoTABgAPslQn0unpKKhsAwA8BkJQBibA87MELlYmS73rOT6GrRwfhXziAD+udxFQfeJXngnff9jWCk0pKU36lb9UTJH3lmcLRfHDdwu/5fxJfcQPa0zYz0lJtRp+xGAeJZQxyY2uUWLuY6+YkTj7SmQAYNbMhAWQbYjDb2yo15qCgAA",
           "color": "#3868a8",
           "bytes": 148597,
-          "alt": "BMW G80 M3 Competition, photograph 1",
+          "alt": "BMW M3 Competition, photograph 1",
           "caption": "",
           "category": "BMW"
         },
@@ -879,7 +879,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBQCdASoTABgAPtFapE0oJSMiKA1RABoJYwC7Ef/gG4HdS7ZovLte49jqnHtfrgpTYAD3Ht/G8gVOTxqCteWuxV1ArK1X2mfHMzeWx27Zxo3WWW6RmeRZV2NL8YSt4/mHx9X0CXY24ocDa8Ia0T1WyEx+yWlcsBgFCH+/NJbsWSqi6C/TJn3BSGya0C9RaMVeOnk54u6NhPofOwEDdR+AAAA=",
           "color": "#88a8c8",
           "bytes": 169985,
-          "alt": "BMW G80 M3 Competition, photograph 2",
+          "alt": "BMW M3 Competition, photograph 2",
           "caption": "",
           "category": "BMW"
         },
@@ -892,7 +892,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwBACdASoTABgAPslSoUunpKMht/VYAPAZCWMAuwAQpq3b5zCu0h56TbcgeWBnNIAA/cnhiojzr0kiHJ/XthW5d2xiiJo+mb0S7R8CSPaPbO+9ypURVOiUJ8zFkneN7vll9zMht9hip7lC4ryCuv0KmFa0ZEz0AccAT34AAAA=",
           "color": "#282828",
           "bytes": 150417,
-          "alt": "BMW G80 M3 Competition, photograph 3",
+          "alt": "BMW M3 Competition, photograph 3",
           "caption": "",
           "category": "BMW"
         },
@@ -905,7 +905,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAADQBQCdASoTABgAPtFcpk6oJSMiKAqpABoJQAIo0CrIkJwOdB+ztIU3j+zN9phedafwdKTLEfYAAP7i3rPISvTTY9SFP6Ns1lBAJd7Ao5fizIxFrrJ6I8YuXTRp4/6/Q64LV4iCdX2dSYICHAf/O1epin9IK7ntTD619C0q+8pp8cGlvv5zoMv7WAR+MgNn3yxBgt3gJrP8AaZAupcnTKQa+zODuvnuqlBjL7zd6ehmhDdVv/lEIgwZ2wozSMzslNzjMbaBuJqAd78ZzSOSFTQMa6ZogpbAAAA=",
           "color": "#080808",
           "bytes": 238563,
-          "alt": "BMW G80 M3 Competition, photograph 4",
+          "alt": "BMW M3 Competition, photograph 4",
           "caption": "",
           "category": "BMW"
         },
@@ -918,7 +918,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABwBQCdASoTABgAPtFcqE4oJSQiKAqpABoJZQCy2KAAEv6m+dO2Y3W+rfJZzQqb2aY6GNAAAP5Hy8myBFdAk6vHXm5eCyjuUdJHVsk1phFtHN5n5z6LDv2eD7eR8xnBAkQSFw727SynsZ98DOTmhTRcJi62f4lWz7i+QLx+MIbMQANkACJ/1Wsr7lIr/W3VVOAzepFGzWnr5AfjVHvFv4QjybUTabXtkpR/kw9nw0M4+vQm4AyPStoCkEv02V93Kf7gmblGKliwN2UAAAA=",
           "color": "#080808",
           "bytes": 303171,
-          "alt": "BMW G80 M3 Competition, photograph 5",
+          "alt": "BMW M3 Competition, photograph 5",
           "caption": "",
           "category": "BMW"
         },
@@ -931,7 +931,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBACdASoTABgAPtFWokuoJKMhsBgMAQAaCUAW9wHoYS3w5IR14xFOHTxxIStTegAA/szS/vnIyPdrW8aK/JnZZsemqyE6P5XyMbwrGWC9+V9I522Dugto2GsQIl543BQIQXTiqwoXkpGIG6lufzEW7XnT6pNPTzuwCWL1XwZCsHooXhAsDuzF4ocqcMQUSj4SEQAA",
           "color": "#284878",
           "bytes": 276052,
-          "alt": "BMW G80 M3 Competition, photograph 6",
+          "alt": "BMW M3 Competition, photograph 6",
           "caption": "",
           "category": "BMW"
         },
@@ -944,7 +944,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAADwBQCdASoTABgAPtFcqU2oJSQiKAqpABoJYgCsAxUECCGKDvdntSXzXrqhX4p+3owf8+NVHvWbAAD8/CEnp2378yl0K0by8TLZ7iezCrx6iJ/Z0O7t6dWYfSfXaF6vnpqePk5jj6Y75kbjwAMipuaXJlAlh3CLNDOlL91MtGta/SWtivhRXxFYRgFYoLC78a/5c9nM9/jortC1Xfa9Mp0OHQYpV01Vh+G5817U24auaNA1dzPXsmKUod0vk68tdd/FHDJ7pOk73D2pra0Wu+OeUIhUTbf6HN/XgEDpxEutVYr2KAUMtx+gdgCR9Fr9AygAAA==",
           "color": "#080808",
           "bytes": 241515,
-          "alt": "BMW G80 M3 Competition, photograph 7",
+          "alt": "BMW M3 Competition, photograph 7",
           "caption": "",
           "category": "BMW"
         },
@@ -957,7 +957,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoTABgAPtFSoUyoJCMiMBgMAQAaCWUAwNw0dC9aY53yy1Mt9goqb6U8JYGwAP72JRjvreX+REleQDcLDfQ7lfHxxOoYfnRRBLlC1K7oYwDu20awGW0qvISh4DVcVGrAGGg0P1MleMC4G+fgX8I+YUb2pBdFpiot8WzBMn45+mRUYnK7Y3N84BUWwi7QuT5YV/V76Ft2k8Lwn8gdNu0bBUqbVMWAAA==",
           "color": "#e8e8e8",
           "bytes": 241548,
-          "alt": "BMW G80 M3 Competition, photograph 8",
+          "alt": "BMW M3 Competition, photograph 8",
           "caption": "",
           "category": "BMW"
         },
@@ -970,7 +970,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBQCdASoTABgAPtFUoUuoJKMhsAgBABoJYwDNhdwLhUbzqfsUmPCn8JEOcuwVOb46XXBJ/gAA/vd3x2rVwNx9glr7t7EomBmKHtk8Zv2ovYmzOncLNE2DXrNQeoc8FQyxY/L4hIkLPIi3DsQ7gfirpQJ8IrWqfB3jMwlFttfyqw3lYhxPvg9aeRJ009qSjjzMqtOt5oU5lt5oFQVS8B7ICvoPPWbYNowAAAAA",
           "color": "#080808",
           "bytes": 365343,
-          "alt": "BMW G80 M3 Competition, photograph 9",
+          "alt": "BMW M3 Competition, photograph 9",
           "caption": "",
           "category": "BMW"
         }
@@ -978,7 +978,7 @@
     },
     {
       "slug": "2025-aston-martin-dbx-707",
-      "title": "2025 Aston Martin DBX 707",
+      "title": "Aston Martin DBX 707",
       "category": "Aston Martin",
       "year": "2025",
       "location": "",
@@ -996,7 +996,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBACdASoTABgAPtFYpUwoJSOiMAgBABoJZQDKACHfE3cMVhfg8lSLPi9JTWY8AAD+9NXTYG/ff7kRkqYY5yx+9qZD5U/0dFVuWHyoDYQ5TpI1TRcmcFO8CnE7XnF6o27JFE44aWNRMVf+m5OwmSE7CFleqQY4upa7QIrU1TtYTNGujjuz0ZUowKUhkSGrh5L2TnK3k/4lEtQAAAA=",
           "color": "#f8f8f8",
           "bytes": 173735,
-          "alt": "2025 Aston Martin DBX 707, photograph 1",
+          "alt": "Aston Martin DBX 707, photograph 1",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1009,7 +1009,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAABwBgCdASoTABgAPtFgqE+oJSOiKAgBABoJYwC0/QA5/8Wv+c9FQMF11gMJC0ejssECF80k/u9XYcxlddAA/mtUxE2qc+VBBY7F3GLwgMt//1lmzRbswn+cOrQ9iJei/oJ58ouLTIK+nPCZ7g1NQ085u/pvc8GzphIEBBlOUnz17jlK1i2JHOystmZDMf8cKPIPe3Fi4PR2AgE6WzkFpf/ZEGOKb8GF5O3T5Xe4uo8mR9lFNigWjv9qoQWCtE6Q1HxLVGcetNio9Z+JQopmvLQ7BodFaMUr1TI1pYjd6a8s+iPBjBVdj7Tz4G0aKAPzgAA=",
           "color": "#080808",
           "bytes": 413864,
-          "alt": "2025 Aston Martin DBX 707, photograph 2",
+          "alt": "Aston Martin DBX 707, photograph 2",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1022,7 +1022,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoTABgAPtFcpk4oJSOiKAqpABoJZQDA3A9oqJLbuRQ61PquoA4D4Hc/rr5gAPgmZMTjITie0/pCfUPFGkPc7Y796Qisg0qpxY1uRw+BcW5TfeJ5r/bVdeZa6h0X7VAe0hm+a6sMgPXT8o0X2XJqrnc8+KDHIYah3eJetQ49xwUqLv7EuKbsuQAFSwluifj5tMKTbShet7mVij+K5/X8YJo2oAA=",
           "color": "#f8f8f8",
           "bytes": 407583,
-          "alt": "2025 Aston Martin DBX 707, photograph 3",
+          "alt": "Aston Martin DBX 707, photograph 3",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1035,7 +1035,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoTABgAPtFgqU+oJSOiKAgBABoJQBdmcHZJg28p85jRKYj8UVTv8nc1EN8i7Rs2AAD+mtM4LLIdkFubeUhSxaN0A71Z5nuXIX/t9XyO37dJTPfANtNB8bFrFgleQp8qv/TTiqkhoZ9cIVYM/0qS/nJfVGCQtp/vL0EJQSwRg/IkKQc4YdKeT7g4Ya+W7Sz9jnoMlEXH9wmzotfi7gaZiJ9cWdfEDe7vYcsDhspg1+aafKB7HzLAV1CvfdLIgAAA",
           "color": "#080808",
           "bytes": 358570,
-          "alt": "2025 Aston Martin DBX 707, photograph 4",
+          "alt": "Aston Martin DBX 707, photograph 4",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1048,7 +1048,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBQCdASoTABgAPtFYo0uoJSMhsAgBABoJZQDI5f/gQH+zJTUQdMioUJD+kURUZYUOgAAA/vABjGlC2H1kgXLAeuTLiqrn5tCVqL12SGU4uwncHYAFfJwcabEpTllWoxNxfJxim7/r/ek372SyTH2BVoT2unIiOOncDkTxGGtuVyIxAAA=",
           "color": "#f8f8f8",
           "bytes": 197512,
-          "alt": "2025 Aston Martin DBX 707, photograph 5",
+          "alt": "Aston Martin DBX 707, photograph 5",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1061,7 +1061,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAwBQCdASoTABgAPtFgqE+oJSOiKAgBABoJZwDD3oAltwvx3woQ3PtskDXj+c0Aag77QAD+9hBv7Jq1SHWrS23SnT1+2OAHzdWF1UJZTG5B3rlaL6oPxyu72l7yguo6Sfp+zRan1xqvlzdasTro5PXoGMHD5VjnFWX4A3s6Ul+mDW39F7UTD7THGol9RqZ2cLBoY20J4T0qFX6611U0Ut093R3yPoxK0iyhPQ6hAIHC4/pwEDQUd5lCc5pjQGads+sEAA==",
           "color": "#f8f8f8",
           "bytes": 236472,
-          "alt": "2025 Aston Martin DBX 707, photograph 6",
+          "alt": "Aston Martin DBX 707, photograph 6",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1074,7 +1074,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBQCdASoTABgAPtFcpE0oJSOiMBgIAQAaCWMAyKn/4F4HVbMCC6Eh8etJ06ROQo9C7YAA/veMWydYzPePYLDBTRbLVsIM0AsySyQ/i9SzfREqlkaYCkMARsxCRLt8uGAorp07eII/xGm6WvjNT7zWqqBCBgIypvpMDxsJe3tDgrbPALa3sBZmjnYB2ESLeWrKq21pCUu7ykjyk5w9N23uEAAAAA==",
           "color": "#080808",
           "bytes": 227937,
-          "alt": "2025 Aston Martin DBX 707, photograph 7",
+          "alt": "Aston Martin DBX 707, photograph 7",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1087,7 +1087,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAAAwBQCdASoTABgAPtFgqE+oJSOiKAgBABoJYgCw/f/i2fC4PCLXi8KiinUk60h0JZB+OgD+wFGixy6F4FMLqmwvdcslJsC6D56wzWh/k1zLLuWqvYl/0xZu+QFKmu8mpBlv5PCsF9NRKa37TrpbssANym5XO4KnncTIgcdJtZF17Sni3T1ww2Wm+Di1EK+NVJU0k9ma6DMkEjlBr4jiTP5E8yHrKk/pMsPtynKK+r8dPjuDreMzVYbzW2HFfnoEzmOPXUlvDba9mJZJKdPcHjAz8KDX20stLAAAAA==",
           "color": "#080808",
           "bytes": 280984,
-          "alt": "2025 Aston Martin DBX 707, photograph 8",
+          "alt": "Aston Martin DBX 707, photograph 8",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1100,7 +1100,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACwBQCdASoTABgAPtFgqE+oJSOiKAgBABoJZQC22f/gHTDHbRjUe/F+VAhJknfudAnw7gnKYAAA/uen9XJWJ2GEPzwHMwrhP2fZ2+7vb73vpVFhgtSiZPsiC/KvmjUdNDyrqkJP18sQtFLSHKh15JX8jqUW2NE2j2299EUw7E3jEXdA5u/yRH0m66Il9ucgcRYeBktdA4bzq20gU8/NG6wnWmw4g/eAO1GcEOqB3ncYdk/qkLZ+eKRL937bZFIQAAA=",
           "color": "#080808",
           "bytes": 299024,
-          "alt": "2025 Aston Martin DBX 707, photograph 9",
+          "alt": "Aston Martin DBX 707, photograph 9",
           "caption": "",
           "category": "Aston Martin"
         },
@@ -1113,7 +1113,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBQCdASoTABgAPtFepE6oJSMiKAqpABoJZwDIXYv0ZcxVgXVpOy3/2aA6RX0HZyuqyuAA/uJyquoO4QebT3+w/vXPPb9W4etCsZDXDIhVTlP/1nnAupnyc6B/vBnwoi2IfKH+8ZGYummSwBUokOqIhJU7Gh8gwdCRKdTrwTps0GGTe1zSfY3GL4RMffM10s7rZRBVRI52MmT7CnBr1K25jLN9xGr5vN6/sK0EzBy6Aat0Lq2NQzl+tyAzZmjC4AA=",
           "color": "#f8f8f8",
           "bytes": 253538,
-          "alt": "2025 Aston Martin DBX 707, photograph 10",
+          "alt": "Aston Martin DBX 707, photograph 10",
           "caption": "",
           "category": "Aston Martin"
         }
@@ -1121,7 +1121,7 @@
     },
     {
       "slug": "mustang-gt",
-      "title": "Mustang GT",
+      "title": "Ford Mustang GT",
       "category": "Ford",
       "year": "2025",
       "location": "",
@@ -1139,7 +1139,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBQCdASoTABgAPtFaqE4oJKQiKAqpABoJZQCw7BEP0qMSAAAuhqYVKvSZgCvBiSwAAP7hbmUPrmKwX8NqN0Oz1KwdbB2VKREEDC5KYW+o2ZCpzvEdSrFfR1pIHfvGMb8jSK0UG0nK1Es9teXUZ69JWXG8UjsdSGFKmbBIqKGeh545uVyWTzJe5TaA4yKRKS/CtojmciGycAAA",
           "color": "#a89888",
           "bytes": 247469,
-          "alt": "Mustang GT, photograph 1",
+          "alt": "Ford Mustang GT, photograph 1",
           "caption": "",
           "category": "Ford"
         },
@@ -1152,7 +1152,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAACQBQCdASoTABgAPtFgqU+oJSOiKAgBABoJYwDLMAgOWGQtLtV85bL51YoQqus/bEOEakDiAAD+1Q+HLCFZLAJ7ux1JxxMx+lM7M3EOd+D4M1refa+XY6buEsLwac/CgcdHACUCNCLPh9nKV1NFN8VTl3gWNERMqqeYDD46+4a1ZFQkeg8wLuf3qiajHn7hA19xf0s2aKEedMiG0qBuU7iEfq/EMFtVB70OV2nYTscrSgQc7PhNDRwD3txDNuQBNgMHLITFeyTwtNRj8n8RogWlnTziNNPShABcoHgA",
           "color": "#080808",
           "bytes": 303195,
-          "alt": "Mustang GT, photograph 2",
+          "alt": "Ford Mustang GT, photograph 2",
           "caption": "",
           "category": "Ford"
         },
@@ -1165,7 +1165,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADwBACdASoTABgAPtFcpk6oJSMiKAqpABoJQBmaMYxOHf5sKYpa6ITwCM0TM8Mr7+AA/vN5rljBbmblV80T2gPTMSr59RZawj460yqHW5GtNNB/pNHZcA4y1GfLCytd6QHPMK8BWCeaI/yn2OZDO1nRi8Fdl/HcuwYoPHNwZ1OVKvKS6WVBAaJG22fxk586rUn5IZbym2+P0afsJhNAn+SCCLg2Auna0eqfyZcDDqaWi0xTsAA=",
           "color": "#080808",
           "bytes": 158703,
-          "alt": "Mustang GT, photograph 3",
+          "alt": "Ford Mustang GT, photograph 3",
           "caption": "",
           "category": "Ford"
         },
@@ -1178,7 +1178,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADwBACdASoTABgAPtFcpk6oJKMiKAqpABoJYwDMHBD2Kn8giFas82h4KSfnzRZnoMAA/u/s9SxCMq6v58prmQ7L9HkeNHBVI2hkFDeAmMV6AHIX1vuhXF1xSrml4g1UbU/UHLD0QFdm7BN9CilX44BTjdCstn6i2uwd4vDH7qbMOgyjXf45526+TIqdr3N7SlE3uB90sxDzpp5sP0sfNz1YH7EBJoMUI0DwirYIAAA=",
           "color": "#080808",
           "bytes": 338455,
-          "alt": "Mustang GT, photograph 4",
+          "alt": "Ford Mustang GT, photograph 4",
           "caption": "",
           "category": "Ford"
         },
@@ -1191,7 +1191,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBQCdASoTABgAPtFYpk0oJSOiMBgIAQAaCWMAuwA1dsfijMGwp+foVAGF6f5/UAAAAP7yWOmN5D+DoNDjXRkLF7UxlgaLnSRYWoG75XipqLjlOh1kW5E4ytmHJP4kauaCqA4gQDa5bBtV1aSYjXGGLIF9vqgaBnILHaCnHEjl+NtNFBZwNsNwyQvQxj59Qb9BvMVTJoAAAA==",
           "color": "#d8d8e8",
           "bytes": 403305,
-          "alt": "Mustang GT, photograph 5",
+          "alt": "Ford Mustang GT, photograph 5",
           "caption": "",
           "category": "Ford"
         },
@@ -1204,7 +1204,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoTABgAPtFcpU0oJSOiMBgIAQAaCWkAAC54YEyGUSTQ34MkcfAPCHgAAP7oqS1zaTGqVF7e/q7UufnXku2Jri9o8I5Cj301qaeG89bUdwW/H7TBKsL3yEFHSC8Jom2TJSMRF9tykfDHWWjZQ/RpNs/C9AQAAA==",
           "color": "#080808",
           "bytes": 162799,
-          "alt": "Mustang GT, photograph 6",
+          "alt": "Ford Mustang GT, photograph 6",
           "caption": "",
           "category": "Ford"
         },
@@ -1217,7 +1217,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADQBACdASoTABgAPtFYpEuoJSOhsAgBABoJYwC7ACHgOuLait6dvsNk5jWDwm7DAAD+78VqEEMeIyCLW7/jDHpnVmwPbZDBzXUqJVK/SNMQs2Vbtd35kWPELB+UQ/C4grwWIKcjO3wf5EnJ3/+KEYamy7BFMJX6JJ44hKvswy3L7zuzSiorPsfi9Tf/QxHHeLihCwfIzaJ7uCnLZKDaZS71SjqD1ZG85dFMu75oAAA=",
           "color": "#e8e8e8",
           "bytes": 437517,
-          "alt": "Mustang GT, photograph 7",
+          "alt": "Ford Mustang GT, photograph 7",
           "caption": "",
           "category": "Ford"
         }
@@ -1225,7 +1225,7 @@
     },
     {
       "slug": "bmw-m4-competition-adro",
-      "title": "BMW M4 Competition, ADRO",
+      "title": "BMW M4 Competition",
       "category": "BMW",
       "year": "2025",
       "location": "",
@@ -1243,7 +1243,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwBACdASoTABgAPtFcp04oJSOiKAqpABoJZwDHMYvgcLQ/Vk+iBcKMOd0+J8r/EyAA/vTM4ZEns+8Jn6tj59Zp/LFBNnPZF2OKxZ/+zhTriZI7ZH4urf/+yD3eowdx7M7f5XYJ4Q6Q6/ih/4vVzRa1KYJNPEVI8SmDS0F6ng2pF1xvgIaIBscAYAtQAAAA",
           "color": "#f8f8f8",
           "bytes": 175428,
-          "alt": "BMW M4 Competition, ADRO, photograph 1",
+          "alt": "BMW M4 Competition, photograph 1",
           "caption": "",
           "category": "BMW"
         },
@@ -1256,7 +1256,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAQBQCdASoTABgAPtFcpk4oJSOiKAqpABoJZQDE2BI/uElHRt5d0UiTRlf3j7DS3pgAAP1S5qZL6GO0SHRJTCMvG/XbQzA3lx2eUSgys57estvjXfP5uMJpN4DNgsuo04EdKgSqCptFNrBFfQZ/cHQEChWCuv7Ba3uu6xOUWrIBHuRhgvEXoPqTLHMvrDejgWQUw10mMtm9kzIhdeYxff/a4ospW0ZVr1WFYq6p90hZ7toDb6HXg9pwZOuli+SDzY/j6HKJIlF5DoesMuAAAA==",
           "color": "#080808",
           "bytes": 253761,
-          "alt": "BMW M4 Competition, ADRO, photograph 2",
+          "alt": "BMW M4 Competition, photograph 2",
           "caption": "",
           "category": "BMW"
         },
@@ -1269,7 +1269,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASoTABgAPtFcqU2oJSQiKAqpABoJZwDPoYyecKQ2jjnDvR6ArE716fEatMLAgAD+9M+KYomcT9TVAHiTOZLZ3Qdcddum8EzoIQcwHittRd5vcL2mMoOdHyWZwtHtT4/lIW1GlhBzL0sV8FlE/Ecc1x4J9vl4tbpPRkOJbkMdka2WB1sUjiHvwSdCMlF2wXzwyyddC63LcvEa3w9eRTTTr0oq3N18uY68XiU/35cwg6UyqLsF5zhgAAAA",
           "color": "#f8f8f8",
           "bytes": 205485,
-          "alt": "BMW M4 Competition, ADRO, photograph 3",
+          "alt": "BMW M4 Competition, photograph 3",
           "caption": "",
           "category": "BMW"
         },
@@ -1282,7 +1282,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACwBQCdASoTABgAPtFapk4oJKOiKAqpABoJZQDKEf/3YAh3cm665vOHVFnc8oQpMM8ZeIPKFUAA/uqsWKH6RzjlcrvYGjZBCn6zZ9M2vHN11WqV8IxzckaMEoMuxMqnFwzmjZAJ6dOqYboi43y7U+aCgC+lGlMCv2bHkyYpuylkfjku94iX7YJhJuxQcYE22CIyzAy2SZG8mwUj+3O36WbxMV9debNGgAA=",
           "color": "#080808",
           "bytes": 333816,
-          "alt": "BMW M4 Competition, ADRO, photograph 4",
+          "alt": "BMW M4 Competition, photograph 4",
           "caption": "",
           "category": "BMW"
         },
@@ -1295,7 +1295,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBQCdASoTABgAPtFcpE0oJSOiMBgIAQAaCWkAzFgR9t9Ass8v7xVBnNOU/qxahrxsmIAA/vIBeHcdCHyrBbcKFyoNwBJT9AxV6aDUZb6DBZj0khr1IlNOtf6TkM3LkVFANKyoyuJrsqH80wVN0i5Xt+MNbB+OhS1kQloqf4TekQLf65P7hR+GEepPjIAA",
           "color": "#f8f8f8",
           "bytes": 287692,
-          "alt": "BMW M4 Competition, ADRO, photograph 5",
+          "alt": "BMW M4 Competition, photograph 5",
           "caption": "",
           "category": "BMW"
         },
@@ -1308,7 +1308,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoTABgAPtFcpU0oJSOiMBgIAQAaCWcAxzA0bEKxOw4sP0mlyov8FdsAAP7tRTmXFrNmK4xY1u8UZ9EB59ZWfrO3kzXTo36qt1CVArRbzXGVDgrwxyq5NaPwTamBjvtpV1OKooW4uRbfV4OwUHP6xq1POomjDkTHAAA=",
           "color": "#f8f8f8",
           "bytes": 228094,
-          "alt": "BMW M4 Competition, ADRO, photograph 6",
+          "alt": "BMW M4 Competition, photograph 6",
           "caption": "",
           "category": "BMW"
         },
@@ -1321,7 +1321,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBQCdASoTABgAPsVQokunpKMhsAwA8BiJZwDL4CHgMxxRmjOSAUyeEW68EKRxJiTj4AD+8dATSInDQ75jtWKJeVkUPwoDpPOk9CuwwTO8qF0cbm7JsSgMlw3NRUGOoOQ0ciiPXqeo7Q9dvvk47wd2xhiP+pH4g8LzS+Yy/aeh/hh8QAA=",
           "color": "#f8f8f8",
           "bytes": 242676,
-          "alt": "BMW M4 Competition, ADRO, photograph 7",
+          "alt": "BMW M4 Competition, photograph 7",
           "caption": "",
           "category": "BMW"
         }
@@ -1329,7 +1329,7 @@
     },
     {
       "slug": "992-gt3-rs",
-      "title": "992 GT3 RS",
+      "title": "Porsche 992 GT3 RS, Red",
       "category": "Porsche",
       "year": "2025",
       "location": "",
@@ -1347,7 +1347,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoTABgAPtFaqU2oJSQiKAqpABoJZgDNwBDljlcFHXZVAfIQ6/uO1O+C3IAMgAD+9hLx452xOSXF6uU+O6ElBYoKpj6Ead5HHebxuePhwXbzeE4olScVr9cuDd4Qv9AGQcj8IDaUUlm+4BlgV3RJR+qFxydaAF5E6wBd87PxMChbC3HTQa939EhoEhHGzjKu/E0TzPW039fbVjX+YWjDK5gq3TxxBUXEWRPC3d0gZ3iPCbMAAAA=",
           "color": "#f8f8f8",
           "bytes": 212548,
-          "alt": "992 GT3 RS, photograph 1",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 1",
           "caption": "",
           "category": "Porsche"
         },
@@ -1360,7 +1360,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAACwBgCdASoTABgAPtFcqE4oJSQiKAqpABoJZgCdIKtJVHgDKBhgmcgqk0jw9UwkCXmL3ss3o3+I9XVzEK8KAAD+e6tW2WPvq80YF+cMzWlompl/JuRR9WCcsSQxa4Ubjt2HPR5FKUT/UhdVmT+abeJ9FkQgpqms3BAbdZttR9J16EHuGvhM98AMHFqI+FbTpCSgce6uO2c6YHb3E/jNAJISAxcMA6zmFDdI71ACZZTgnVlbfBXI6yK9w/u+bxpUZKlKNhzVB5/uE4+JGBiRzTJk8eyUpuG6HdcQNchzBf8Y4S5FBuna8QkZ6MZVBAos0v8KawHLHhzabhfpo4/3/LTVNwgAAA==",
           "color": "#f8f8f8",
           "bytes": 290627,
-          "alt": "992 GT3 RS, photograph 2",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 2",
           "caption": "",
           "category": "Porsche"
         },
@@ -1373,7 +1373,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABwBQCdASoTABgAPtFcp06oJSOiKAqpABoJaADG9YyKcQ9hY36G3Xz3ilMmwMfWAPvqKH6AAP61qJ9vJezH3ZSNpup3pZ1gQpeWpJ941xuHsvKQuwi6gSl2vep6L12SZebd2zyQ9Mc9qVZMNbDksR+WujJAx2+GsqQOku5rgjhN4jteaYl/zW4jfeys501Uxrp4dTn3H7Gglbk2Zo/dHo4nDGl2GcwfoKKQ3JJMVyoeblCO8iu0iofV+/8jI7RaF1r/0rtKZ2JsAA==",
           "color": "#080808",
           "bytes": 237217,
-          "alt": "992 GT3 RS, photograph 3",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 3",
           "caption": "",
           "category": "Porsche"
         },
@@ -1386,7 +1386,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABwBQCdASoTABgAPtFepE6oJSMiKAqpABoJagC7L68A9//hjmNo747DVA9Gp7oocRTnX84AAP71mdnoxp200i0WjvpDiM8EEbBs9yZZN5Y8/Leryr5s0FxcaVaj8sYFKCLSeugCZMLym+jxZLscaCW3nLgv/E2yzcHlQLoyOk3fQlXGtRg+4CwvmIoyK+n5s55LMTQEzuwkNnk+Ozguj2Z7iy/ranqBRESZClXoidx70geOIs1NLWoXR/xCol+LpmAtSiTgAQMc9ZgyLCiVuqtHXX8iBZAA",
           "color": "#080808",
           "bytes": 286134,
-          "alt": "992 GT3 RS, photograph 4",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 4",
           "caption": "",
           "category": "Porsche"
         },
@@ -1399,7 +1399,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAwBQCdASoTABgAPtFSo0woJCMiMBgMAQAaCWwAuwANs4jGjC483xw0QJQaNUQgJhzhAAD+40nqW3RC26cHcmE6+rItc6uTSsNjv79MUvAdsQzEp2oRVoE7Oarvyf/5dUZQHikYi0j11mXmbS//HWngtP3BDGwIRw4AmtKl+v5A0qaxatPJX1N77CqMW83XKwU9wfwwHss93Y1hcu8xk0N9VOoXFP+bWns/dzUk0fEYanmX6RQmj1x9rN1PG/+o74osf53/4Mp/kc4vBv9s0LmV5pwUAAAA",
           "color": "#e80808",
           "bytes": 398075,
-          "alt": "992 GT3 RS, photograph 5",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 5",
           "caption": "",
           "category": "Porsche"
         },
@@ -1412,7 +1412,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACQBACdASoTABgAPtFWokuoJKMhsAgBABoJQBmaBHnfT9xJjcot/Sc63objR4AA/uPAPDE2VFazHuuSIA0yU+lXzg0SOrVhWavk8hIpmlX6/xCpOkDid4DmkNMxa3CUpyWO+YOe8RjuAUsgmHqUbJtmip4xQChPtyfhbnRoQ9FRkHmu+cIGcR/PzN2XyCuFQkxRwBrEU8QAAAAA",
           "color": "#383838",
           "bytes": 169404,
-          "alt": "992 GT3 RS, photograph 6",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 6",
           "caption": "",
           "category": "Porsche"
         },
@@ -1425,7 +1425,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBQCdASoTABgAPsFIn0unpCKht/qoAPAYCWwAzP+PbNUWxY2/9i4lhWx0E2MYbGVCmCCjAAD+x/hrxgjD70SzxoMsc1eijDcSa6d6Jrbm++9cWJ+ZX0nApC9IyLWpZGJ3EvgUW9scd/tEffy64aZa0iFNxw/jC0z3PcBrYsrolxRAqNiSPb/qgg34RCSYWB4GB/mJaj+Mr/MkixvzS7oR38BwwbVYapxwxsl7QNq5lOqUvwWBLpr+IzvXrpbVN2N32t7jyQnb6QdKLAAAAA==",
           "color": "#c8c8c8",
           "bytes": 204193,
-          "alt": "992 GT3 RS, photograph 7",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 7",
           "caption": "",
           "category": "Porsche"
         },
@@ -1438,7 +1438,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASoTABgAPtFUoUwoJKMiMBgMAQAaCWQAx/ATsE0IbIECQ8N5lMshfz9THsUPToAA/vVzSrT41+6BX4PlLomWfu1le+Oi/YbjvOvSzDOynM3YDCAxw1O76l+aDnsxkfinbPUan8Wcq7SLzzyrduzwx8QHXMmRP3n+9ZDpaISDmsr5YkxQu3ONJxf0ln6NbwKFIGpynAAA",
           "color": "#383838",
           "bytes": 198290,
-          "alt": "992 GT3 RS, photograph 8",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 8",
           "caption": "",
           "category": "Porsche"
         },
@@ -1451,7 +1451,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoTABgAPtFaqU2oJSQiKAqpABoJZgDNwBDljlcFHXZVAfIQ6/uO1O+C3IAMgAD+9hLx452xOSXF6uU+O6ElBYoKpj6Ead5HHebxuePhwXbzeE4olScVr9cuDd4Qv9AGQcj8IDaUUlm+4BlgV3RJR+qFxydaAF5E6wBd87PxMChbC3HTQa939EhoEhHGzjKu/E0TzPW039fbVjX+YWjDK5gq3TxxBUXEWRPC3d0gZ3iPCbMAAAA=",
           "color": "#f8f8f8",
           "bytes": 212548,
-          "alt": "992 GT3 RS, photograph 9",
+          "alt": "Porsche 992 GT3 RS, Red, photograph 9",
           "caption": "",
           "category": "Porsche"
         }
@@ -1459,7 +1459,7 @@
     },
     {
       "slug": "mustang-gt-5-0",
-      "title": "Mustang GT 5.0",
+      "title": "Ford Mustang GT 5.0",
       "category": "Ford",
       "year": "2025",
       "location": "",
@@ -1477,7 +1477,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBQCdASoTABgAPtFapU0oJSOiMBgIAQAaCWMAuzLyAcX/5zlpzA7XwaAnXp6LxBccyt6gUAD+8KyL7H3QNL676GoI1zYORqhRNXX82akgUpry/hRNbzgr5CIWBf7GYQkdP86AM1SK/Pu08j5cLAhGccN6YmgDLMGA746+WuSnpWUEgebSgjnq1zpqcJK/fssDCBaLUKPFHFp+ffrccUCcAyzIvrzwPhruvUV2RMcKqhirhkI4eAoA",
           "color": "#f8f8f8",
           "bytes": 231964,
-          "alt": "Mustang GT 5.0, photograph 1",
+          "alt": "Ford Mustang GT 5.0, photograph 1",
           "caption": "",
           "category": "Ford"
         },
@@ -1490,7 +1490,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACQBQCdASoTABgAPtFco02oJSMiKA1RABoJZQDIBT0J/gGPTYe/csLYnf4oGjgIXwRkf5RwgAD+9XvQBJoHGQa8y20kNR29/zSoIpSWN8RsmR05lE6KNw8lxxnbCxP5fLyjGZ/agzIEOblgC0DnCTSg9dzEf3PWmVJgBeXURSZYKa5g9H6zGq1dJVp1AVzEP0nnI9BykccQRNcnyHeV6Iswk7y2D3a2dhC3NfoQkPPAR8BV1uCLxFGEYesmr5edSAA=",
           "color": "#080808",
           "bytes": 162040,
-          "alt": "Mustang GT 5.0, photograph 2",
+          "alt": "Ford Mustang GT 5.0, photograph 2",
           "caption": "",
           "category": "Ford"
         },
@@ -1503,7 +1503,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAAAwBgCdASoTABgAPtFgqE+oJSOiKAgBABoJaACdM1dv/sW7aBJd5lcHUH8t2O9MDas8u4lGseHe8fQAAP7LzDsIkqw5IMqlO+jBF/XjjF32mmik4qQElv9rue1pXvGIex6F+o/zWvX6ycb0ZEhHyKOPcUWyLPOJ/bq1O/u207QAfPSrPf6sTPmw3szimUZVP+QVSHden+vBa2y9C9YO5LXwInS4vrUC7Z/63w+PDl9+Gn5ExcujeC3tOc1s+4BDqDQ9caO4rdYIHnT29CIFUFSydshpzhsItY1PdN7q5P7x21KQ+O7cKG4C3yQVPIO0XaG+zOR/hosbKQBdGNKkAAAA",
           "color": "#080808",
           "bytes": 190940,
-          "alt": "Mustang GT 5.0, photograph 3",
+          "alt": "Ford Mustang GT 5.0, photograph 3",
           "caption": "",
           "category": "Ford"
         },
@@ -1516,7 +1516,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBQCdASoTABgAPtFUokuoJKMhsAgBABoJQBdmUABqYWNdcpGxGACFY9fy/GxrPAkAAP70UwhzbT1nG8N2aizgukbB4xi+EiNTZPFoQTvaZ+1rhj7VjNQSoM9Ydflfz8MNqHFhtD26WmheXHCMeF0oIhsHTRWDwm7PywaB5R6av1qBKiSZTNEaFCjiBgJpO639VevKWehwgQb4YhlE5U6I8tW+AAAA",
           "color": "#080808",
           "bytes": 152387,
-          "alt": "Mustang GT 5.0, photograph 4",
+          "alt": "Ford Mustang GT 5.0, photograph 4",
           "caption": "",
           "category": "Ford"
         },
@@ -1529,7 +1529,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoTABgAPtFUpk2oJCOiMBgIAQAaCWQAACXKKHdS0Es/P8BltcWwRClgAAD+p7OfwkYI6+357KgD2lmyIx82hxLSja4CbXVN/iIQhqDrRJf8j/+pWGDN/dt/qo6hNNY34VVdaETZjsHzx3Zd3ZeiHUnpXTGvc/L/OUOwoMzLewgfwOrWHq2BdA1dM2WA2wbADgAAAA==",
           "color": "#c8c8b8",
           "bytes": 217177,
-          "alt": "Mustang GT 5.0, photograph 5",
+          "alt": "Ford Mustang GT 5.0, photograph 5",
           "caption": "",
           "category": "Ford"
         }
@@ -1537,7 +1537,7 @@
     },
     {
       "slug": "991-2-gt3-rs",
-      "title": "991.2 GT3 RS",
+      "title": "Porsche 991.2 GT3 RS",
       "category": "Porsche",
       "year": "2025",
       "location": "",
@@ -1555,7 +1555,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoTABgAPtFcp04oJSOiKAqpABoJZACxHxrT9Rn87ABBqOwhEB53vGakqeYVyOp4AAD+2VIV+9RmYIRvjVTEVEdFL5XXhoarCoqStRTGYV0jBVsLeg9bVO1r1Yj05fosJfT2ipzsNJNM4uPthNJo3VuEnRSZS6voCinjtgk/JQNmTzouylSaacs6Sx0sWE1I+tXmfcX5XkT2K8Uej4khc6xm9wc8LowrZlv49SHrBOSycQHBO3xIwAAA",
           "color": "#b8b8a8",
           "bytes": 233106,
-          "alt": "991.2 GT3 RS, photograph 1",
+          "alt": "Porsche 991.2 GT3 RS, photograph 1",
           "caption": "",
           "category": "Porsche"
         },
@@ -1568,7 +1568,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAAAQBgCdASoTABgAPtFepU6oJSMiKAqpABoJbAC7GaAlkkcqUf9hdfDp0JBbGbsn4C8/GxTZlSjAlAAA/q+P1TLN6SeivOHlAP2DatZfBte0L6zjYDGNLBSt9ZIRLXMe3tVydoXQloHsMQD9aLnA8eTmJ8BzXzpadyHkkn9mBXdLIAAAInx9vw8nbeYABi/yIjPvGsf3O8Ka6TbY/AICO9OtzY4jscUH859f+tYJuLCQBoGGqt8ddGKRLOiLLDUTxRlvHtvxWxQZjBe1drmfuvVx2AzSIt6IGnLkc1cDOXf2F87T//LlGgJB0+UjThHCKVEWHs0/3KTg0xhD+SmAAA==",
           "color": "#080808",
           "bytes": 184397,
-          "alt": "991.2 GT3 RS, photograph 2",
+          "alt": "Porsche 991.2 GT3 RS, photograph 2",
           "caption": "",
           "category": "Porsche"
         },
@@ -1581,7 +1581,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAADwBQCdASoTABgAPtFapk6oJKMiKAqpABoJYgC7L5BGQcrcUK54nFK9kkodO83rAh72o6V150dScAD+6/vPpGa5QRKRTBRN345Vx2VVKDe4KCw7vkdD3b8XWT9dWjto968GryZVSxoun/uDgTpa6wEjM4r+wN26bdHplHzzf0AEwv/CNCqqNmHZIxg9tHNwhL5MplYO5WyfeDuJ0/krD03xypS8fUb+/C11Kawl1kD09Fha+mia1ar+9zSv+hhAp2QKGviEb0rH19DkASdlBogm0HNkLvduCIMeWLsLtOiLQwAAAAA=",
           "color": "#b8b8a8",
           "bytes": 167650,
-          "alt": "991.2 GT3 RS, photograph 3",
+          "alt": "Porsche 991.2 GT3 RS, photograph 3",
           "caption": "",
           "category": "Porsche"
         },
@@ -1594,7 +1594,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAAAwBQCdASoTABgAPtFSokuoJKMhsBgMAQAaCWQAnTNkJbwH4cIybvIb7NjEsp3yKxZoAAD51oAwkT3x9vscuEw5+Af/ClhVgPanAPCs48Yrl4r6VZ7dRQpRCBKHpX8ULVrSVWnlj2hKx8Z/qaEyXa/JlHf9mVKa0SN1Da7ELREDILTi0A/VHLrjoisHDTwYeAu/e22MaHKNaGBM/ZMwQp9j1sEKtns8jihIh5tAAfK5RYS9eYOPxaufXID5PTVlUAA=",
           "color": "#4878c8",
           "bytes": 349527,
-          "alt": "991.2 GT3 RS, photograph 4",
+          "alt": "Porsche 991.2 GT3 RS, photograph 4",
           "caption": "",
           "category": "Porsche"
         },
@@ -1607,7 +1607,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAAAwBgCdASoTABgAPtFYpU0oJSOiMBgIAQAaCUAXZl6n+6YB122YHhsmrmXxxJrANTXKj5Is9cFvtsVAAP70Iq3fKEWDqWFTQHNB0Zi9bxQsNArfQTgwvzvueJ113bEi9v/FDBaDwsEJnlhvIBmS0rpSN654Mcws1ooMprUc+SOfPGBhmD5aOLVeJhlQpKpcEyk81pGe/XgF348J0bcKP5aVlUHmltoMP0BB4mradC2s0xCmZY1LB3wznRenUCBsmZbPvOpWoKGsahkmf7L6PLAn5Sfe/KI/fNGdTubTJKOsD7hlznY53UOG1cvhMOnn3pFcMl7kIAA=",
           "color": "#181818",
           "bytes": 237493,
-          "alt": "991.2 GT3 RS, photograph 5",
+          "alt": "Porsche 991.2 GT3 RS, photograph 5",
           "caption": "",
           "category": "Porsche"
         },
@@ -1620,7 +1620,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAQBQCdASoTABgAPtFQo0woJCMiMBgMAQAaCWYArAANybmp5VgBcbMZozg413CeGDqAAP5UA7coOQHk4YjM9Y5UFTmZ2iXl0D/ZKypfiR7TDkoljKOlmGRYdocd7P5DIi5VstvZEFBVnQ+Ras4CxrEWUi8Hia84TGxUAnduw7wUjiwEtIGhm7K4q5RV7gfv+5rvXfgfHfZqjM60BV2eNWhBG25qlsry3tYLDe5uWziPhDNW7zvDp6ePXNcr90h30wAAAA==",
           "color": "#081808",
           "bytes": 776941,
-          "alt": "991.2 GT3 RS, photograph 6",
+          "alt": "Porsche 991.2 GT3 RS, photograph 6",
           "caption": "",
           "category": "Porsche"
         },
@@ -1633,7 +1633,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAADQBQCdASoTABgAPtFcpU6oJSMiKAqpABoJbACpI0JWAEEGGKtPsf1PT0KYJwq/08T/iptW1xAAAP7p71wYoN2DnME1jR/fS3Tu6TNf9mckHWy0j4qGMuDuAeNCfwW1BF0tXgoR0OagGcwfYL7mu/zrkCpX8ReiLg6x+ao3t45NeeDekAWzPcn1nWri9BtZwc+8MImXoX7kVI0JVV6Vq9kSrwEVfZOGI/8whXchq432X13Q6GkaTqVNCZcd4saZuSP0Wi04dhnbxKf2mwmmscA2G/S7mXvIIxMXLiYnjcbuRIuAG0UyUBCAOoeGpD/whiKGN5ugr7imS8QA",
           "color": "#080808",
           "bytes": 281153,
-          "alt": "991.2 GT3 RS, photograph 7",
+          "alt": "Porsche 991.2 GT3 RS, photograph 7",
           "caption": "",
           "category": "Porsche"
         }
@@ -2083,7 +2083,7 @@
     },
     {
       "slug": "porsche-992-1-turbo-s",
-      "title": "Porsche 992.1 Turbo S",
+      "title": "Porsche 911 Turbo S",
       "category": "Porsche",
       "year": "2025",
       "location": "",
@@ -2101,7 +2101,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAQBQCdASoTABgAPtFepE6oJSMiKAqpABoJYwC7AYxiYgfabEKOqxiyt7t34FAUAdAAAPjFFj5b2vss/e+Rr6rVmdePpiFzM4jSSIIGNFCuqbZA7YGVeX+JImwVaPKIRClt3KafULW+uZUHFJBNnNw7GWFG40KqNINbEEFnh/wBPKvTSVzYzp7EjjjhsUyy/CU2nswjLgyY4bzmSTqNzVADJv34VhTj6TIuRc2KocrQaQrGCz2PlG5eSDlIeJn0nBcSBgx43mhm9GGT8mVFSDIr5TAkwAAA",
           "color": "#f8f8f8",
           "bytes": 606975,
-          "alt": "Porsche 992.1 Turbo S, photograph 1",
+          "alt": "Porsche 911 Turbo S, photograph 1",
           "caption": "",
           "category": "Porsche"
         },
@@ -2114,7 +2114,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAACQBQCdASoTABgAPtFgqU+oJSOiKAgBABoJQBgh0BDYM8EOX6NeGyYtLyJ7ATuqmxY1v+o6AAD9eDidekrYnZnIvM2M4zijMySN2BwBvPfulivbtcRdYfIIe9GAPpN8IIX8IbzWh1yx4ZtW0vq6ahWOnBlQ6MT3gctakYfY9qVRZ5x4EHlDPZnbDNGwLw6Enn76tXiYZtK+cpFrhdRpyFoWJsUhdWE4z8ZWJI1Ko1NjMPY0CGs5BGOIqNgrMjatTdbP6WDih/ow+4s386hvtyfbuwZiD+rl4ZwqRefoSU3yQw+Z/vHGzFsTqRhjUUimssQmW/l9Gg/WcM4AaomDzRgLmxB/3lYzGbAAAA==",
           "color": "#080808",
           "bytes": 395370,
-          "alt": "Porsche 992.1 Turbo S, photograph 2",
+          "alt": "Porsche 911 Turbo S, photograph 2",
           "caption": "",
           "category": "Porsche"
         },
@@ -2127,7 +2127,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBQCdASoTABgAPtFgqU+oJSOiKAgBABoJZQC9Wd3AdMZfoqV3aunywNeGWp+HPu0IiL9/IAD4Y291GS4b5Hwo1JE1G1CgMmhwwLhcnm4tNigVaic73pmcBpyG/mJLucJH7zVTqPKjmlVne+xYgkmJU/CWC0QwRmKZ/ZvsO1i1xddSRiu0hoi+SQEYdhQuq3D310KC2KCgNjwCcbhez0zbIJ3tb2TVoAdnN46n7kNKTJEQ12G8ea9Jv56gC0wKBAAAAA==",
           "color": "#080808",
           "bytes": 263340,
-          "alt": "Porsche 992.1 Turbo S, photograph 3",
+          "alt": "Porsche 911 Turbo S, photograph 3",
           "caption": "",
           "category": "Porsche"
         },
@@ -2140,7 +2140,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAAAQBgCdASoTABgAPtFgqU+oJSOiKAgBABoJZQCzoKtJ/jeBcKhwoxTT+wo5qwBWWGpBu8ZfOsRJ0AAA/phL8RYxFJx+Ki+ngG59ShM8us1C7P0XucLFFIpPLGoE81919k7vU5ifkX/+6d96mlU87l49F0h8+XLuBkgclMfhOqIyFQeNv5+O6gzrfQDOvtQmc1d8gy895rdIUTDuNkyaYuYl0mjel4p6+yRt+DNcwif43+oe7+stnzTTCCmHE9j9ljRTe2aNYigFdshTQhnpBmqMga+HIvj/sQltfCCDqsjj0KaRJP2ATpWAAAA=",
           "color": "#888888",
           "bytes": 403930,
-          "alt": "Porsche 992.1 Turbo S, photograph 4",
+          "alt": "Porsche 911 Turbo S, photograph 4",
           "caption": "",
           "category": "Porsche"
         },
@@ -2153,7 +2153,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBQCdASoTABgAPtFQpEwoJCOiMBgMAQAaCWcAxNmMEj1uh941P46l5pzP3aEpXuxlQQN+30AAAP6yM6kMfPrjum4THk5IgMlTMdNgGFD2n2hF7qZ4n8Bdh1F1OmFgzDHUDN9F0fqxkQiP929xM2u+xzPgwhetS9pLMfwL26dYLGGNspArDdPAAj7ezSkkF7398esVZEr17lKSZE1xya7sIInS+9FNnURhfUgMkcXwAA==",
           "color": "#f8f8f8",
           "bytes": 296054,
-          "alt": "Porsche 992.1 Turbo S, photograph 5",
+          "alt": "Porsche 911 Turbo S, photograph 5",
           "caption": "",
           "category": "Porsche"
         }
@@ -2161,7 +2161,7 @@
     },
     {
       "slug": "mclaren-p1-marlboro-hdk",
-      "title": "McLaren P1, Marlboro HDK",
+      "title": "McLaren P1 HDK",
       "category": "McLaren",
       "year": "2025",
       "location": "",
@@ -2179,7 +2179,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAQBgCdASoTABgAPtFUpU2oJCOiMBgIAQAaCWQAnTLqL/4tk8yaDsl2yrJP9JLBMlhVqsuwML5S8AAA/sjGXrmT0DBWcYV7XsR1CFzg/1pj2oinSbbMzCAZbdPVF2mmU0B5qetufrozrt8vGMF7NrEDZtTYOI/bGZK+tf/KsLB3mgOmVn5ylM/9yTgYGCp+6j7qeBtu6b+dLLUFyQUAO6yJBsBcLrIE48y5+644/NotNNc0kbt2BW9ObruMscnKvsL8aawaxdm+lD0eeE9X8KYR39HrU9AA",
           "color": "#080808",
           "bytes": 329070,
-          "alt": "McLaren P1, Marlboro HDK, photograph 1",
+          "alt": "McLaren P1 HDK, photograph 1",
           "caption": "",
           "category": "McLaren"
         },
@@ -2192,7 +2192,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBQCdASoTABgAPsFKoEunpCMht/qoAPAYCWQAuzM0PgHQBQb2torDSwx5F19UdZXANQAA/t7aabYAQT8Ud1p/KwcQKHHX74u6hJxBOL2ebink1fR8AjxshaREb+bTW4MOaW2mmq6gIxRrBfUOuu6gZCplBjybxLWfxmUaAsEsu25McI+yZ5KHtXesAACyg47jcPusZ2XVqiOgJ5nY0oMAAAA=",
           "color": "#b8d8f8",
           "bytes": 228880,
-          "alt": "McLaren P1, Marlboro HDK, photograph 2",
+          "alt": "McLaren P1 HDK, photograph 2",
           "caption": "",
           "category": "McLaren"
         },
@@ -2205,7 +2205,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAAAQBgCdASoTABgAPtFYpU0oJSOiMBgIAQAaCWgAnTNY7rpuhbBJUDhFRxPITsBYKtKV1FpIFFmzjwAA/uFAwTTXvS/AdPMrGZmx3sf3tjjK/byZ6+LSpx+Ki72+/Vzw/C65VQtZ0rNemzDF1lHM+VTsIXtkK86Z1i/oQuXdGtWE0ECa6/NvcVQT0vDA/lEY3l83FbQolYb9aRiXbY2WTV170tH1Xi5A8xX8iAkEtvE+npI3CzHDR76k3U9aOaMxjmibnWdqr1zIaF8J45cvEgS3/nD5Fo6lDwxsx35t+ztQ2eDa53RRa4PPGIYjTt4+7oCzC59Fr0QYEqUwsjajSNFG2P0AAA==",
           "color": "#080808",
           "bytes": 335262,
-          "alt": "McLaren P1, Marlboro HDK, photograph 3",
+          "alt": "McLaren P1 HDK, photograph 3",
           "caption": "",
           "category": "McLaren"
         },
@@ -2218,7 +2218,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBQCdASoTABgAPslSn0unpKKhsAwA8BkJZgCdMoAlwhgTydkxvPeMxlExu9640AwFf0MtP60AAP5jL0T+psYazFRlyFXNaVSJMyC3NgdDtJjq7Vl6h82ckYL0jzvPV5bVIXluQAYTBN5K83bMIIe7nC7GQrczmlxzt09bMq0UJrVQyaIov//GdfnkRm7/nA17jXx8ceXPBF7+/t856pZ0YFQCp3iDv+vMOE9UVph+aHgl2m8poG81hsLR7SD+jQkbsKvZx9FukxATWoAAAA==",
           "color": "#080808",
           "bytes": 265899,
-          "alt": "McLaren P1, Marlboro HDK, photograph 4",
+          "alt": "McLaren P1 HDK, photograph 4",
           "caption": "",
           "category": "McLaren"
         },
@@ -2231,7 +2231,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBQCdASoTABgAPtFWo0uoJKMhsAgBABoJaACdMw6DUF+dx9Z4NoJFbOF0PHMV43Z6tVgAAP7INHkUAw5DXnku1WdI5+HyzriZvwh0+3qWkDQuqSAOP9AtLM2bLDtVz+B3jznns5d5mXTGJmsfayaoRyoqOyoTWxqJyX4H3Z04QaMvfabj0E6YUOVC1ex2iha6yoOmHd7J1dc3eCrylyLI3NJIRRxt8Nk1PutzPEibmeJnlcAAAA==",
           "color": "#080808",
           "bytes": 130643,
-          "alt": "McLaren P1, Marlboro HDK, photograph 5",
+          "alt": "McLaren P1 HDK, photograph 5",
           "caption": "",
           "category": "McLaren"
         }
@@ -2239,7 +2239,7 @@
     },
     {
       "slug": "mclaren-at-moda-miami",
-      "title": "McLaren at Moda Miami",
+      "title": "McLaren P1",
       "category": "McLaren",
       "year": "2025",
       "location": "",
@@ -2257,7 +2257,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRh4BAABXRUJQVlA4IBIBAADwBgCdASoTABgAPtFcpk6oJSMiKAqpABoJZACdM1j6Jmxu6r9M/hSIkAL1aiiKTHiKMwXpr0cpzd/l3LU3wpgAAP7wTBjD2nFkkG3vuERrY6/Jjb07PjsR5AK34+c7Q0zPu4de8s2oexIqBhNDlQoekr9QxMxJLnZ6flE3G1s5vFxGScTYqE0rsgtnSjL+Da//7R/AGU8PCus1W+0yWO1u1d9iLblb70P4TbH3CHMCgEJjXyRFr/yJTtsn/kSZJdatYWbhInH9JO/WnoZXS9IySSDOI0S15Mjii9U/VmL5ZmC3R4fvQsbv2340Njgxs353X3mC+7itgIyXhUBopPVhhvrrouvRiNxAFeXnhqmauaAA",
           "color": "#f8f8f8",
           "bytes": 270125,
-          "alt": "McLaren at Moda Miami, photograph 1",
+          "alt": "McLaren P1, photograph 1",
           "caption": "",
           "category": "McLaren"
         },
@@ -2270,7 +2270,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACwBQCdASoTABgAPtFepE6oJSMiKAqpABoJZACxDViJtjeAD0SaD4SapOlTLXrM/poAt648QiAA/urzFDXEIzNwWjTNyHztn7ugfTeGspmqLXx1uT+Qbo824YBg+q9iWzpDi5TXkJSmk8GVMboq8jx2Al/dcYC4c05v/rOyAicfyup0TeVUPjEn/WBsNI6ELNbqFg3lF+Q8Qa+lR05FGVhdCR55r9K/cFhhucbMn1NmaNzkMITJvTDRE9nlw8/w2bvlDDsqk17m6zTM3aVX2F/6hqH91p6rP3Xv496o4YEz5l8U+HbReIXtuzXUeH4RIv/Yk0Ehd2JE1eNosIBf456874leUAAA",
           "color": "#f8f8f8",
           "bytes": 337915,
-          "alt": "McLaren at Moda Miami, photograph 2",
+          "alt": "McLaren P1, photograph 2",
           "caption": "",
           "category": "McLaren"
         }
@@ -2278,7 +2278,7 @@
     },
     {
       "slug": "gt3-rs-meet",
-      "title": "GT3 RS Meet",
+      "title": "Porsche GT3 RS",
       "category": "Porsche",
       "year": "2025",
       "location": "",
@@ -2296,7 +2296,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBQCdASoTABgAPtFWpk0oJCOiMBgIAQAaCWYAwcwR/8L4PPlqH2P3bROVmI6NX97xpPzgAP4eCQun0pqlmj/k1Ku0l8x/8JJ+TKmBRvUdUON1xRCf4z2SRS/ZrJ6IKucAm4wKAcWqipGBzNiV2X5zyXrtIKbMb3cGf7eIl7DTIuluHDjt6Onh4k6q03VLQrJMz7ys1NceK3ettU1cMbrAdqtKKbZf6CSY2r70mb0dYR7rgAA=",
           "color": "#181818",
           "bytes": 169221,
-          "alt": "GT3 RS Meet, photograph 1",
+          "alt": "Porsche GT3 RS, photograph 1",
           "caption": "",
           "category": "Porsche"
         },
@@ -2309,7 +2309,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBQCdASoTABgAPtFYpU0oJSOiMBgIAQAaCWYAnTKAAYAegerCnDBvr4JRMuyuyuivgAD+6/40VSsx2AkXQUuMxLdYhsrEblHlx9b3MtzemlWndqIGgHWBfdYMbAO5pu2liLUCtX6YNe5mDRQBu1JuWH1Zz/Sliykt5y90t7cTSQabh8NOh3w3v013Ab6ITK08Y/WR+o0dh2lqgPjG+lrJmADq5MAAAAA=",
           "color": "#085898",
           "bytes": 250100,
-          "alt": "GT3 RS Meet, photograph 2",
+          "alt": "Porsche GT3 RS, photograph 2",
           "caption": "",
           "category": "Porsche"
         },
@@ -2322,7 +2322,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACQBQCdASoTABgAPtFgqE+oJSOiKAgBABoJQBOmUAS34X9yOT0LkTSkq03ta5KmInZA5t5rAAD+7oijxjeZnJFLsJ/3FxnPmevP718Hppis2y/JCBaOkutOGmres7UqIVnTZYGxHiDymu7ZtgtcgiMfuXLuAOCsSf/EENj6kef/pOfziluL5tY94vPJ6j+N2HeL6J0RzOoSwpg3YA0aBm4rjUOlzEkTCBOPiVvD6Uu2YLrrHdTaXTc+/NB8UMACiABWH0Zg3SfwAA==",
           "color": "#88b8c8",
           "bytes": 204759,
-          "alt": "GT3 RS Meet, photograph 3",
+          "alt": "Porsche GT3 RS, photograph 3",
           "caption": "",
           "category": "Porsche"
         },
@@ -2335,7 +2335,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASoTABgAPtFgqU+oJSOiKAgBABoJZADCgAr/DtRPc3fNYjTBbWBL0OFP8JukAAD0AjVJPj+n2vniGbMMsfKVVRWmM+OTFlClgJUOA1rSjTfkTxmxqwpusc6HMIFsmKRaHd1lb0Qray+6omDmmQLWAumGtnfKqJMHi5xAdw33J/FNCDavTXO0PrsQk35QweZrLYzAVF24lHEGWeb9wsyfwXoPSy2hvFIUAzJ0AQCIAAA=",
           "color": "#282828",
           "bytes": 193084,
-          "alt": "GT3 RS Meet, photograph 4",
+          "alt": "Porsche GT3 RS, photograph 4",
           "caption": "",
           "category": "Porsche"
         },
@@ -2348,7 +2348,7 @@
           "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwBACdASoTABgAPtFWpUyoJKOiKA1RABoJYgC7AYwSUeMRshzP8zV8Iemdce0PzAAA/qzwwJZUfkWfFU8/pg45ifM9XB0MYfS/YvqmKefjrEZY9/48ELTZebqGbb4KzkOauOWx70yoqYD6MqbyXgLDeEPHfEZB1cU74lPWDrz/XRh/izqLcl9Br+ZnPzwWePLGZKNn4amF7VrpqpwkBmYAAAA=",
           "color": "#5878a8",
           "bytes": 256046,
-          "alt": "GT3 RS Meet, photograph 5",
+          "alt": "Porsche GT3 RS, photograph 5",
           "caption": "",
           "category": "Porsche"
         }
@@ -2356,8 +2356,8 @@
     },
     {
       "slug": "supercar-saturdays",
-      "title": "Supercar Saturdays",
-      "category": "Meets",
+      "title": "Lamborghini Aventador",
+      "category": "Lamborghini",
       "year": "2024",
       "location": "",
       "summary": "",
@@ -2374,9 +2374,9 @@
           "blurDataURL": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAAAwBQCdASoTABgAPtFgqE+oJSOiKAgBABoJQBZwMYiOJA5kK51PhRjs3pSW4OShLuXwAAD+xf1EZDIjF4bC5My43wqP+Gs/zm9HCiOWZHawSugQkKz9B5q0Aa/3VELhzRfruRFpc7oxVc6SgC+VVDyZ+LPUH19sXbB2naz5TbI0NDvw/X0M13grzxLaXDh/qRq8mcuYr58DooQEcYXoA2DdUogJBY0GMc6j1r+XuAjW+CywHNk0yRkfQ6juDdkgvkTKhHo4Nf4FZettdc3z7Ua+714bp1BG2AA=",
           "color": "#080808",
           "bytes": 458931,
-          "alt": "Supercar Saturdays, photograph 1",
+          "alt": "Lamborghini Aventador, photograph 1",
           "caption": "",
-          "category": "Meets"
+          "category": "Lamborghini"
         },
         {
           "id": "supercar-saturdays/02",
@@ -2387,9 +2387,9 @@
           "blurDataURL": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADwBACdASoTABgAPtFcpE6oJSMiKAqpABoJYwDDNBEDOLi5M8JpkaEav2fYMhy1hIAA/uAGLiU70oS8aNOC+O2mx/Bby8ezgrBHlib4yemIWdnHqNBpfVPs8hwnhNHu/WFYhOdGLdb0T8YCZ4/ElNamcIDZ3kgTuJStgW7wSjZbZJV0QsJ4HJXOpzk/DVyVDOdZV1H4SoyzNuqQF+H6Q6nr3/SC+22UFqgv0X9btuArAB0eHpiSxz05qXKj/SzszfxJpCWAAAA=",
           "color": "#080808",
           "bytes": 287072,
-          "alt": "Supercar Saturdays, photograph 2",
+          "alt": "Lamborghini Aventador, photograph 2",
           "caption": "",
-          "category": "Meets"
+          "category": "Lamborghini"
         },
         {
           "id": "supercar-saturdays/03",
@@ -2400,9 +2400,9 @@
           "blurDataURL": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwBACdASoTABgAPtFepk6oJSMiKAqpABoJZwDE2AyYCkw531hGd3Zvew27HGqY8MAA/vVxr8vJHgw5esvsXbpZXXd+8R8VLm1BS178i2IRJJAyN6Lmz/jZTonV6OWzFUX31h2VU34tnO9hstij6nlF5ms5hDTt0IlApDD0d+so8OWyXSo4EXk/B1xo6nAmo36Ecm7oXz2xO5ttKQZgUbou8i0x6d5LCIrGMAAA",
           "color": "#080808",
           "bytes": 261783,
-          "alt": "Supercar Saturdays, photograph 3",
+          "alt": "Lamborghini Aventador, photograph 3",
           "caption": "",
-          "category": "Meets"
+          "category": "Lamborghini"
         }
       ]
     },

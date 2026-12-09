@@ -45,7 +45,7 @@ export const allSeries: Series[] = library.series.map((series) => ({
 function describePhoto(photo: Photo, series: Pick<Series, "title" | "category" | "location">) {
   const index = series.title ? `${series.title}` : "Photograph";
   const parts = [photo.category || series.category, series.location].filter(Boolean);
-  return `${index}${parts.length ? `, ${parts.join(", ").toLowerCase()}` : ""}, photographed by Oliver Klein`;
+  return `${index}${parts.length ? `, ${parts.join(", ").toLowerCase()}` : ""}, photographed by olik`;
 }
 
 /** Every photograph across the library, in series order. */

@@ -160,7 +160,6 @@ export function Header() {
               <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" className="eyebrow link-line">
                 Instagram @{site.instagram.handle}
               </a>
-              <span className="eyebrow text-stone">{site.photographer}</span>
             </motion.div>
           </motion.div>
         )}

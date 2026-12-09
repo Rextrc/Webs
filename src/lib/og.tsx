@@ -79,7 +79,7 @@ export async function renderOgImage({ photo, title }: { photo?: Photo; title?: s
               <span style={{ color: "#ff3333" }}>.</span>
             </div>
             <div style={{ fontSize: 20, letterSpacing: 3, textTransform: "uppercase", opacity: 0.8 }}>
-              {site.photographer}
+              Car photography
             </div>
           </div>
         </div>

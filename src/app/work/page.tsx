@@ -9,7 +9,7 @@ import { allPhotos, allSeries, categories, getCover, projects, withContext } fro
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Car photos by Oliver Klein, Miami.",
+  description: "Car photos by olik.",
   alternates: { canonical: abs("/work") },
 };
 

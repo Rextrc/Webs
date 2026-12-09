@@ -25,10 +25,10 @@ const ORIGIN = (
 export const abs = (path = "/") => `${ORIGIN}${BASE_PATH}${path === "/" ? "" : path}`;
 
 export const site = {
-  brand: "OLIK",
-  photographer: "Oliver Klein",
+  brand: "olik",
+  photographer: "olik",
   /** Used for <title>, search results and link previews. */
-  description: "Car photography in Miami by Oliver Klein.",
+  description: "Car photography by olik. Rollers, statics, videos.",
   instagram: {
     handle: "olik.visuals",
     url: "https://www.instagram.com/olik.visuals/",
@@ -61,18 +61,18 @@ export const homepage = {
   introPhoto: "992-gt3-rs/08",
   /** Draft copy. Rewrite in your own voice. */
   intro: {
-    lead: "I shoot cars in Miami.",
-    body: "Rolling shots, static shoots and car meets.",
+    lead: "I shoot cars.",
+    body: "Rollers, statics, videos.",
   },
 };
 
 export const about = {
-  headline: "Oliver Klein",
+  headline: "olik",
   /** Draft copy. Rewrite in your own voice; nothing here should be invented. */
   intro: [
-    "I'm Oliver Klein. I shoot cars in Miami.",
-    "Rolling shots, static shoots and car meets, all on a Sony Alpha.",
-    "Want your car shot? Send me a message.",
+    "I'm olik, I shoot cars.",
+    "Rollers, statics, videos.",
+    "Want your car shot? Shoot me a text.",
   ],
   /** Optional portrait of you. Empty: no portrait is shown. */
   portrait: "",
@@ -85,6 +85,6 @@ export const inquiry = {
    * Options for "Type of shoot". Photo categories in your library are added
    * automatically in front of these.
    */
-  shootTypes: ["Car shoot", "Rolling shots", "Event or meet", "Brand / Commercial", "Something else"],
+  shootTypes: ["Roller", "Static", "Video", "Something else"],
   budgets: ["Under USD 500", "USD 500 to 1,500", "USD 1,500 to 5,000", "USD 5,000 and above", "Not sure yet"],
 };

@@ -1,5 +1,5 @@
 {
-  "title": "McLaren P1, Marlboro HDK",
+  "title": "McLaren P1 HDK",
   "category": "McLaren",
   "year": "2025",
   "summary": "",
@@ -15,19 +15,19 @@
   ],
   "photos": {
     "01.jpg": {
-      "alt": "McLaren P1, Marlboro HDK, photograph 1"
+      "alt": "McLaren P1 HDK, photograph 1"
     },
     "02.jpg": {
-      "alt": "McLaren P1, Marlboro HDK, photograph 2"
+      "alt": "McLaren P1 HDK, photograph 2"
     },
     "03.jpg": {
-      "alt": "McLaren P1, Marlboro HDK, photograph 3"
+      "alt": "McLaren P1 HDK, photograph 3"
     },
     "04.jpg": {
-      "alt": "McLaren P1, Marlboro HDK, photograph 4"
+      "alt": "McLaren P1 HDK, photograph 4"
     },
     "05.jpg": {
-      "alt": "McLaren P1, Marlboro HDK, photograph 5"
+      "alt": "McLaren P1 HDK, photograph 5"
     }
   }
 }

@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cover = getCover(series);
   const description =
     series.summary ||
-    `${series.title}${series.category ? `, ${series.category.toLowerCase()}` : ""} photography by ${site.photographer}.`;
+    `${series.title}, photographed by ${site.photographer}.`;
   return {
     title: series.title,
     description,

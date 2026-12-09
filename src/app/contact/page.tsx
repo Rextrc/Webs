@@ -7,7 +7,7 @@ import { categories } from "@/lib/library";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Commissions and collaborations with ${site.brand}. Tell ${site.photographer} about your project.`,
+  description: `Want your car shot? Shoot ${site.brand} a text.`,
   alternates: { canonical: abs("/contact") },
 };
 
@@ -24,7 +24,7 @@ export default function ContactPage() {
         <FadeUp className="col-span-12 md:col-span-4" delay={0.1}>
           <div className="space-y-10 md:sticky md:top-[calc(var(--nav-h)+2rem)]">
             <p className="max-w-sm text-[1.0625rem] leading-relaxed text-paper/75">
-              Tell me about your car and when you want to shoot.
+              Which car, where, and when.
             </p>
             <div>
               <p className="eyebrow mb-3 text-stone">Instagram</p>
