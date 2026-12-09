@@ -21,14 +21,16 @@ export const site = {
   /** Optional public email shown on the contact page. Leave empty to hide it. */
   email: "",
   /**
-   * Canonical URL. Set NEXT_PUBLIC_SITE_URL in Vercel once a domain is attached.
-   * Vercel's production URL is used automatically until then.
+   * Canonical URL. Set NEXT_PUBLIC_SITE_URL once a custom domain is attached.
+   * Until then the host's own public domain is used (Railway or Vercel).
    */
   url:
     process.env.NEXT_PUBLIC_SITE_URL ??
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "http://localhost:3000"),
+    (process.env.RAILWAY_PUBLIC_DOMAIN
+      ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}`
+      : process.env.VERCEL_PROJECT_PRODUCTION_URL
+        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+        : "http://localhost:3000"),
   locale: "en",
 } as const;
 

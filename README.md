@@ -47,6 +47,20 @@ Until photographs are imported, every image slot renders as a labelled empty pla
 
 With neither configured the API returns 503 and the form tells the visitor nothing was sent and points them to Instagram. A success message only appears after the provider accepts the message.
 
+## Deploying to Railway
+
+`railway.json` sets the build (`npm run build`) and start (`npm run start`, which listens on Railway's `$PORT`).
+
+```bash
+npm i -g @railway/cli
+railway login
+railway init            # create a project (first time only)
+railway up              # upload and deploy this folder
+railway domain          # generate a public *.up.railway.app domain
+```
+
+Set variables with `railway variables --set KEY=value` or in the dashboard: `NEXT_PUBLIC_SITE_URL` once you attach a custom domain (until then `RAILWAY_PUBLIC_DOMAIN` is used automatically), plus the contact form variables. Redeploy after changing them, since URLs are baked in at build time.
+
 ## Deploying to Vercel
 
 1. Import the repository in Vercel. Framework preset: Next.js. No build settings to change.
