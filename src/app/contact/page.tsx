@@ -17,10 +17,16 @@ export default function ContactPage() {
 
       <div className="mt-10 flex max-w-xl flex-col gap-4">
         <a
+          href={`sms:${site.phone.href}`}
+          className="inline-flex min-h-16 items-center justify-center rounded-full bg-accent px-8 text-[1.25rem] font-semibold text-white hover:opacity-90"
+        >
+          Text {site.phone.display}
+        </a>
+        <a
           href={site.instagram.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-16 items-center justify-center rounded-full bg-accent px-8 text-[1.25rem] font-semibold text-white hover:opacity-90"
+          className="inline-flex min-h-16 items-center justify-center rounded-full border border-white/30 px-8 text-[1.25rem] font-medium hover:bg-white/10"
         >
           Message @{site.instagram.handle} on Instagram
         </a>

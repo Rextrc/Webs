@@ -35,6 +35,8 @@ export const site = {
   },
   /** Optional public email shown on the contact page. Leave empty to hide it. */
   email: "",
+  /** Public phone number for texts. */
+  phone: { display: "+1 786 690 2232", href: "+17866902232" },
   /**
    * The site is served under a sub-path of the domain, https://olik.app/pics.
    * Set NEXT_PUBLIC_BASE_PATH="" to serve from the root instead.

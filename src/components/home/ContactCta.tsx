@@ -9,12 +9,12 @@ export function ContactCta() {
       </h2>
       <p className="mt-4 text-[1.25rem] text-paper/80">Shoot me a text.</p>
       <div className="mt-8 flex flex-wrap gap-4">
-        <Link
-          href="/contact"
+        <a
+          href={`sms:${site.phone.href}`}
           className="inline-flex min-h-14 items-center rounded-full bg-accent px-8 text-[1.125rem] font-semibold text-white hover:opacity-90"
         >
-          Contact me
-        </Link>
+          Text {site.phone.display}
+        </a>
         <a
           href={site.instagram.url}
           target="_blank"

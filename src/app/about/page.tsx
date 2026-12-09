@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Photo } from "@/components/media/Photo";
-import { Link } from "@/components/providers/TransitionProvider";
 import { about, site, abs } from "@/content/site";
 import { aboutPhotos, aboutPortrait } from "@/lib/library";
 
@@ -24,12 +23,12 @@ export default function AboutPage() {
           ))}
         </div>
         <div className="mt-10 flex flex-wrap gap-4">
-          <Link
-            href="/contact"
+          <a
+            href={`sms:${site.phone.href}`}
             className="inline-flex min-h-14 items-center rounded-full bg-accent px-8 text-[1.125rem] font-semibold text-white hover:opacity-90"
           >
-            Contact me
-          </Link>
+            Text {site.phone.display}
+          </a>
           <a
             href={site.instagram.url}
             target="_blank"
