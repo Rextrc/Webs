@@ -50,7 +50,7 @@ export function Photo({
   const reduced = useReducedMotion();
   const [loaded, setLoaded] = useState(false);
   const ratio = photo ? photo.width / photo.height : slotRatio;
-  const animateReveal = reveal;
+  const animateReveal = false && reveal;
 
   const frameStyle: CSSProperties =
     mode === "intrinsic" ? { aspectRatio: String(ratio), ...style } : { ...style };
@@ -85,7 +85,7 @@ export function Photo({
             draggable={false}
             className={`object-cover transition-[transform,opacity,filter] duration-[1400ms] ease-[var(--ease-out-expo)] ${
               hover ? "group-hover/photo:scale-[1.02]" : ""
-            } ${loaded ? "opacity-100 blur-0" : "opacity-90 blur-[2px]"} ${imageClassName}`}
+            } ${loaded ? "opacity-100" : "opacity-100"} ${imageClassName}`}
           />
         </motion.div>
       ) : (

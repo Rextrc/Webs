@@ -38,7 +38,7 @@ export function Hero({ photo, mobilePhoto, caption, position = "50% 50%" }: Hero
   }
 
   return (
-    <section aria-label="Introduction" className="relative h-[100svh] min-h-[32rem] w-full overflow-hidden bg-ink text-paper">
+    <section aria-label="Introduction" className="relative h-[88svh] min-h-[30rem] w-full overflow-hidden bg-ink text-paper">
       <div className="absolute inset-0" style={{ backgroundColor: photo?.color }}>
         {picture ?? <EmptyPlate label="Hero: landscape, 3000 px or larger" className="pt-[calc(var(--nav-h)+1rem)]" />}
       </div>
@@ -49,9 +49,9 @@ export function Hero({ photo, mobilePhoto, caption, position = "50% 50%" }: Hero
             I shoot cars<span className="serif-accent">.</span>
           </h1>
         </FadeUp>
-        <FadeUp immediate delay={0.25} className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 text-[1.0625rem]">
-          <Link href="/work" className="link-line">View work</Link>
-          <Link href="/contact" className="link-line text-paper/80">Get in touch</Link>
+        <FadeUp immediate delay={0.25} className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 text-[1.125rem]">
+          <a href="#cars" className="inline-flex min-h-14 items-center rounded-full bg-white px-8 text-[1.125rem] font-semibold text-black hover:bg-white/90">See all cars</a>
+          <Link href="/contact" className="inline-flex min-h-14 items-center rounded-full border border-white/40 px-8 text-[1.125rem] font-medium hover:bg-white/10">Contact</Link>
           {caption && <span className="text-paper/70 sm:ml-auto">{caption}</span>}
         </FadeUp>
       </div>

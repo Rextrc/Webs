@@ -1,9 +1,5 @@
 import type { Metadata } from "next";
-import { InquiryForm } from "@/components/contact/InquiryForm";
-import { PageHeader } from "@/components/PageHeader";
-import { FadeUp } from "@/components/motion/Reveal";
-import { inquiry, site, abs } from "@/content/site";
-import { categories } from "@/lib/library";
+import { abs, site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -12,45 +8,31 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const shootTypes = [...new Set([...categories.map((c) => c.name), ...inquiry.shootTypes])];
-
   return (
-    <>
-      <PageHeader
-        eyebrow="Contact"
-        title={["Book a ", { text: "shoot.", className: "serif-accent" }]}
-      />
-      <section className="grid grid-cols-12 gap-x-4 gap-y-20 px-gutter pb-32 sm:gap-x-6 sm:pb-48">
-        <FadeUp className="col-span-12 md:col-span-4" delay={0.1}>
-          <div className="space-y-10 md:sticky md:top-[calc(var(--nav-h)+2rem)]">
-            <p className="max-w-sm text-[1.0625rem] leading-relaxed text-paper/75">
-              Which car, where, and when.
-            </p>
-            <div>
-              <p className="eyebrow mb-3 text-stone">Instagram</p>
-              <a
-                href={site.instagram.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="link-line text-[1.375rem] tracking-[-0.02em]"
-              >
-                @{site.instagram.handle} ↗
-              </a>
-            </div>
-            {site.email && (
-              <div>
-                <p className="eyebrow mb-3 text-stone">Email</p>
-                <a href={`mailto:${site.email}`} className="link-line text-[1.375rem] tracking-[-0.02em]">
-                  {site.email}
-                </a>
-              </div>
-            )}
-          </div>
-        </FadeUp>
-        <FadeUp className="relative col-span-12 md:col-span-7 md:col-start-6" delay={0.2}>
-          <InquiryForm shootTypes={shootTypes} budgets={inquiry.budgets} />
-        </FadeUp>
-      </section>
-    </>
+    <section className="px-gutter pb-24 pt-[calc(var(--nav-h)+3rem)]">
+      <h1 className="display text-[clamp(2.5rem,7vw,5rem)]">
+        Want your car shot<span className="serif-accent">?</span>
+      </h1>
+      <p className="mt-5 text-[1.5rem] leading-snug text-paper/90">Shoot me a text.</p>
+
+      <div className="mt-10 flex max-w-xl flex-col gap-4">
+        <a
+          href={site.instagram.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-16 items-center justify-center rounded-full bg-accent px-8 text-[1.25rem] font-semibold text-white hover:opacity-90"
+        >
+          Message @{site.instagram.handle} on Instagram
+        </a>
+        {site.email && (
+          <a
+            href={`mailto:${site.email}`}
+            className="inline-flex min-h-16 items-center justify-center rounded-full border border-white/30 px-8 text-[1.25rem] font-medium hover:bg-white/10"
+          >
+            {site.email}
+          </a>
+        )}
+      </div>
+    </section>
   );
 }

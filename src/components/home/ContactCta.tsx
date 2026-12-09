@@ -1,38 +1,29 @@
-import { SplitReveal, FadeUp } from "@/components/motion/Reveal";
 import { Link } from "@/components/providers/TransitionProvider";
 import { site } from "@/content/site";
 
 export function ContactCta() {
   return (
-    <section aria-labelledby="contact-cta" className="relative bg-ink px-gutter pb-10 pt-32 sm:pt-48">
-      <p className="eyebrow mb-10 text-stone">Commissions and collaborations</p>
-      <Link href="/contact" className="group block" aria-label="Book a shoot. Get in touch.">
-        <SplitReveal
-          as="h2"
-          text={["Book a ", { text: "shoot.", className: "serif-accent" }]}
-          className="display text-[clamp(2.75rem,7vw,5.5rem)] transition-opacity duration-700 group-hover:opacity-80"
-          stagger={0.08}
-        />
-      </Link>
-      <FadeUp className="mt-14 grid grid-cols-12 gap-x-4 gap-y-6" delay={0.2}>
-        <div className="col-span-12 sm:col-span-6 md:col-span-4">
-          <Link href="/contact" className="group inline-flex items-center gap-4 border-b border-paper pb-2 text-[1.0625rem]">
-            Get in touch
-            <span className="transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:translate-x-2">→</span>
-          </Link>
-        </div>
-        <div className="col-span-12 sm:col-span-6 md:col-span-4 md:col-start-9">
-          <a
-            href={site.instagram.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center gap-4 border-b border-line pb-2 text-[1.0625rem] text-paper/80 hover:text-paper"
-          >
-            Instagram @{site.instagram.handle}
-            <span className="transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:-translate-y-1 group-hover:translate-x-1">↗</span>
-          </a>
-        </div>
-      </FadeUp>
+    <section aria-labelledby="contact-cta" className="bg-ink px-gutter pb-20 pt-16 sm:pt-24">
+      <h2 id="contact-cta" className="display text-[clamp(2.25rem,6vw,4.5rem)]">
+        Want your car shot<span className="serif-accent">?</span>
+      </h2>
+      <p className="mt-4 text-[1.25rem] text-paper/80">Shoot me a text.</p>
+      <div className="mt-8 flex flex-wrap gap-4">
+        <Link
+          href="/contact"
+          className="inline-flex min-h-14 items-center rounded-full bg-accent px-8 text-[1.125rem] font-semibold text-white hover:opacity-90"
+        >
+          Contact me
+        </Link>
+        <a
+          href={site.instagram.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-14 items-center rounded-full border border-white/30 px-8 text-[1.125rem] font-medium hover:bg-white/10"
+        >
+          Instagram @{site.instagram.handle}
+        </a>
+      </div>
     </section>
   );
 }

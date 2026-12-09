@@ -50,7 +50,7 @@ export const homepage = {
   /** Full-screen opening photograph. Landscape works best. Empty: first landscape photograph. */
   hero: "992-gt3-rs-wing-out/07",
   /** CSS object-position for the hero crop on wide screens (x y). Keeps the subject centred. */
-  heroPosition: "50% 82%",
+  heroPosition: "50% 78%",
   /** Optional portrait crop of the hero for phones. Empty: uses `hero`. */
   heroMobile: "",
   /** Selected work grid, in order. 6 to 9 photographs read best. Empty: one cover per series. */

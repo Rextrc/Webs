@@ -19,9 +19,9 @@ export function Footer() {
           </a>
         </div>
         <nav aria-label="Footer" className="md:col-span-3 md:col-start-7">
-          <p className="eyebrow mb-4 text-stone">Index</p>
-          <ul className="space-y-2 text-[0.9375rem]">
-            <li><Link href="/work" className="link-line">Work</Link></li>
+          <p className="eyebrow mb-4 text-stone">Pages</p>
+          <ul className="space-y-2 text-[1.0625rem]">
+            <li><Link href="/work" className="link-line">Cars</Link></li>
             <li><Link href="/about" className="link-line">About</Link></li>
             <li><Link href="/contact" className="link-line">Contact</Link></li>
           </ul>
@@ -33,7 +33,7 @@ export function Footer() {
 
       <div className="mt-16 flex flex-col gap-2 py-6 text-stone sm:flex-row sm:items-center sm:justify-between">
         <p className="eyebrow">© {year} {site.brand}.</p>
-        <p className="eyebrow">All rights reserved</p>
+        
       </div>
     </footer>
   );
