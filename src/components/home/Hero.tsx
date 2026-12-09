@@ -50,8 +50,8 @@ export function Hero({ photo, mobilePhoto, caption, position = "50% 50%" }: Hero
           </h1>
         </FadeUp>
         <FadeUp immediate delay={0.25} className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 text-[1.125rem]">
-          <a href="#cars" className="inline-flex min-h-14 items-center rounded-full bg-white px-8 text-[1.125rem] font-semibold text-black hover:bg-white/90">See all cars</a>
-          <Link href="/contact" className="inline-flex min-h-14 items-center rounded-full border border-white/40 px-8 text-[1.125rem] font-medium hover:bg-white/10">Contact</Link>
+          <a href="#cars" className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 text-[1rem] font-medium text-black hover:bg-white/90">See all cars</a>
+          <Link href="/contact" className="inline-flex min-h-12 items-center rounded-lg border border-white/25 px-5 text-[1rem] hover:bg-white/10">Contact</Link>
           {caption && <span className="text-paper/70 sm:ml-auto">{caption}</span>}
         </FadeUp>
       </div>

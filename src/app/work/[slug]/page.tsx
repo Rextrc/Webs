@@ -63,14 +63,14 @@ export default async function ProjectPage({ params }: Props) {
       <nav aria-label="More cars" className="mt-16 flex flex-wrap gap-4">
         <Link
           href="/work"
-          className="inline-flex min-h-14 items-center rounded-full border border-white/30 px-8 text-[1.125rem] font-medium hover:bg-white/10"
+          className="inline-flex min-h-12 items-center rounded-lg border border-white/25 px-5 text-[1rem] hover:bg-white/10"
         >
           All cars
         </Link>
         {next && (
           <Link
             href={`/work/${next.slug}`}
-            className="inline-flex min-h-14 items-center rounded-full bg-white px-8 text-[1.125rem] font-semibold text-black hover:bg-white/90"
+            className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 text-[1rem] font-medium text-black hover:bg-white/90"
           >
             Next: {next.title} →
           </Link>

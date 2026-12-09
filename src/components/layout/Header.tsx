@@ -35,8 +35,8 @@ export function Header() {
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
-                    className={`flex min-h-12 items-center rounded-full px-4 text-[1.0625rem] font-medium sm:px-5 sm:text-[1.125rem] ${
-                      isActive(item.href) ? "bg-white/15 text-paper" : "text-paper/85 hover:bg-white/10"
+                    className={`flex min-h-12 items-center rounded-lg px-4 text-[1rem] sm:px-4 sm:text-[1.0625rem] ${
+                      isActive(item.href) ? "bg-white/10 text-paper" : "text-paper/85 hover:bg-white/10"
                     }`}
                   >
                     {item.label}

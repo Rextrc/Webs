@@ -25,7 +25,7 @@ export default function AboutPage() {
         <div className="mt-10 flex flex-wrap gap-4">
           <a
             href={`sms:${site.phone.href}`}
-            className="inline-flex min-h-14 items-center rounded-full bg-accent px-8 text-[1.125rem] font-semibold text-white hover:opacity-90"
+            className="inline-flex min-h-12 items-center rounded-lg bg-white px-5 text-[1rem] font-medium text-black hover:bg-white/90"
           >
             Text {site.phone.display}
           </a>
@@ -33,7 +33,7 @@ export default function AboutPage() {
             href={site.instagram.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-14 items-center rounded-full border border-white/30 px-8 text-[1.125rem] font-medium hover:bg-white/10"
+            className="inline-flex min-h-12 items-center rounded-lg border border-white/25 px-5 text-[1rem] hover:bg-white/10"
           >
             Instagram @{site.instagram.handle}
           </a>
