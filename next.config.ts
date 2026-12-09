@@ -6,13 +6,19 @@ const nextConfig: NextConfig = {
   basePath,
   poweredByHeader: false,
   images: {
-    formats: ["image/avif", "image/webp"],
-    // 75 for grids, 90 for full-screen viewing.
-    qualities: [75, 90],
-    deviceSizes: [640, 828, 1080, 1280, 1600, 1920, 2560, 3200],
-    imageSizes: [64, 128, 256, 384, 512],
-    minimumCacheTTL: 60 * 60 * 24 * 365,
-    localPatterns: [{ pathname: `${basePath}/photos/**`, search: "" }],
+    loader: "custom",
+    loaderFile: "./src/lib/image-loader.ts",
+    deviceSizes: [480, 640, 828, 1080, 1280, 1600, 1920],
+    imageSizes: [64, 128, 256, 384],
+  },
+  async headers() {
+    // Photos are plain static files: let browsers and the CDN keep them for a week.
+    return [
+      {
+        source: "/:dir(img|photos)/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
+      },
+    ];
   },
   async redirects() {
     return [
