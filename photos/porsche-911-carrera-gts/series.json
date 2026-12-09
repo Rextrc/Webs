@@ -1,0 +1,29 @@
+{
+  "title": "Porsche 911 Carrera GTS",
+  "category": "Porsche",
+  "year": "2025",
+  "summary": "",
+  "order": 17,
+  "project": true,
+  "published": true,
+  "sequence": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "photos": {
+    "01.jpg": {
+      "alt": "Porsche 911 Carrera GTS, photograph 1"
+    },
+    "02.jpg": {
+      "alt": "Porsche 911 Carrera GTS, photograph 2"
+    },
+    "03.jpg": {
+      "alt": "Porsche 911 Carrera GTS, photograph 3"
+    },
+    "04.jpg": {
+      "alt": "Porsche 911 Carrera GTS, photograph 4"
+    }
+  }
+}

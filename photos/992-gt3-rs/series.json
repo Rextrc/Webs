@@ -1,0 +1,45 @@
+{
+  "title": "992 GT3 RS",
+  "category": "Porsche",
+  "year": "2025",
+  "summary": "",
+  "order": 11,
+  "project": true,
+  "published": true,
+  "sequence": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "photos": {
+    "01.jpg": {
+      "alt": "992 GT3 RS, photograph 1"
+    },
+    "02.jpg": {
+      "alt": "992 GT3 RS, photograph 2"
+    },
+    "03.jpg": {
+      "alt": "992 GT3 RS, photograph 3"
+    },
+    "04.jpg": {
+      "alt": "992 GT3 RS, photograph 4"
+    },
+    "05.jpg": {
+      "alt": "992 GT3 RS, photograph 5"
+    },
+    "06.jpg": {
+      "alt": "992 GT3 RS, photograph 6"
+    },
+    "07.jpg": {
+      "alt": "992 GT3 RS, photograph 7"
+    },
+    "08.jpg": {
+      "alt": "992 GT3 RS, photograph 8"
+    }
+  }
+}

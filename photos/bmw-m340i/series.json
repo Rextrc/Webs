@@ -1,0 +1,29 @@
+{
+  "title": "BMW M340i",
+  "category": "BMW",
+  "year": "2025",
+  "summary": "",
+  "order": 16,
+  "project": true,
+  "published": true,
+  "sequence": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "photos": {
+    "01.jpg": {
+      "alt": "BMW M340i, photograph 1"
+    },
+    "02.jpg": {
+      "alt": "BMW M340i, photograph 2"
+    },
+    "03.jpg": {
+      "alt": "BMW M340i, photograph 3"
+    },
+    "04.jpg": {
+      "alt": "BMW M340i, photograph 4"
+    }
+  }
+}

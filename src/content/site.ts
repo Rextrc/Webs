@@ -48,19 +48,19 @@ export const site = {
 
 export const homepage = {
   /** Full-screen opening photograph. Landscape works best. Empty: first landscape photograph. */
-  hero: "",
+  hero: "992-gt3-rs-wing-out/01",
   /** Optional portrait crop of the hero for phones. Empty: uses `hero`. */
   heroMobile: "",
   /** Selected work grid, in order. 6 to 9 photographs read best. Empty: one cover per series. */
-  selectedWork: [] as string[],
+  selectedWork: ["992-gt3-rs-wing-out/01","mclaren-miami/01","carrera-rs-vintage-porsche/01","corvette-z06/01","bmw-g80-m3-competition/01","992-gt3-rs/01","mclaren-570s/01","amg-c63-s-super-bowl-week/01","audi-rs-5/01"],
   /** Series slugs shown as featured projects. Empty: the first four projects. */
-  featuredProjects: [] as string[],
+  featuredProjects: ["992-gt3-rs-wing-out","mclaren-miami","carrera-rs-vintage-porsche","corvette-z06","bmw-g80-m3-competition"],
   /** Photograph beside the introduction. Portrait works best. Empty: first portrait frame. */
-  introPhoto: "",
+  introPhoto: "992-gt3-rs/01",
   /** Draft copy. Rewrite in your own voice. */
   intro: {
-    lead: "OLIK is the photographic practice of Oliver Klein.",
-    body: "Considered images, made slowly. Light, form and the moment before it passes.",
+    lead: "Car photography in Miami by Oliver Klein.",
+    body: "Rolling shots, static portraits and meets, shot on Sony Alpha.",
   },
 };
 
@@ -68,8 +68,8 @@ export const about = {
   headline: "Oliver Klein",
   /** Draft copy. Rewrite in your own voice; nothing here should be invented. */
   intro: [
-    "OLIK is the photographic practice of Oliver Klein.",
-    "The work is built on restraint: careful framing, honest light and the patience to wait for the frame that matters. Every photograph is made to be looked at for longer than a scroll.",
+    "Oliver Klein is a car photographer based in Miami, working under the name OLIK.",
+    "Most of the work is rolling and static shoots with owners, plus car meets, shot on Sony Alpha.",
     "Open to commissions and collaborations.",
   ],
   /** Optional portrait of you. Empty: no portrait is shown. */
@@ -83,6 +83,6 @@ export const inquiry = {
    * Options for "Type of shoot". Photo categories in your library are added
    * automatically in front of these.
    */
-  shootTypes: ["Portrait", "Editorial", "Brand / Commercial", "Event", "Something else"],
+  shootTypes: ["Car shoot", "Rolling shots", "Event or meet", "Brand / Commercial", "Something else"],
   budgets: ["Under USD 500", "USD 500 to 1,500", "USD 1,500 to 5,000", "USD 5,000 and above", "Not sure yet"],
 };

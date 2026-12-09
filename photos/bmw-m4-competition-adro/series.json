@@ -1,0 +1,41 @@
+{
+  "title": "BMW M4 Competition, ADRO",
+  "category": "BMW",
+  "year": "2025",
+  "summary": "",
+  "order": 10,
+  "project": true,
+  "published": true,
+  "sequence": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "photos": {
+    "01.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 1"
+    },
+    "02.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 2"
+    },
+    "03.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 3"
+    },
+    "04.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 4"
+    },
+    "05.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 5"
+    },
+    "06.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 6"
+    },
+    "07.jpg": {
+      "alt": "BMW M4 Competition, ADRO, photograph 7"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Lexus IS 350 F Sport",
+  "category": "Lexus",
+  "year": "2025",
+  "summary": "",
+  "order": 14,
+  "project": true,
+  "published": true,
+  "sequence": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+  ],
+  "photos": {
+    "01.jpg": {
+      "alt": "Lexus IS 350 F Sport, photograph 1"
+    },
+    "02.jpg": {
+      "alt": "Lexus IS 350 F Sport, photograph 2"
+    },
+    "03.jpg": {
+      "alt": "Lexus IS 350 F Sport, photograph 3"
+    },
+    "04.jpg": {
+      "alt": "Lexus IS 350 F Sport, photograph 4"
+    }
+  }
+}

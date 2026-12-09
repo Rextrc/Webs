@@ -1,0 +1,25 @@
+{
+  "title": "Supercar Saturdays",
+  "category": "Meets",
+  "year": "2024",
+  "summary": "",
+  "order": 23,
+  "project": true,
+  "published": true,
+  "sequence": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "photos": {
+    "01.jpg": {
+      "alt": "Supercar Saturdays, photograph 1"
+    },
+    "02.jpg": {
+      "alt": "Supercar Saturdays, photograph 2"
+    },
+    "03.jpg": {
+      "alt": "Supercar Saturdays, photograph 3"
+    }
+  }
+}
