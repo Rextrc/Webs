@@ -54,7 +54,7 @@ export function SelectedWork({ items }: { items: LightboxItem[] }) {
     <section aria-labelledby="selected-work" className="relative bg-ink px-gutter pb-32 pt-28 sm:pb-48 sm:pt-40">
       <header className="mb-20 grid grid-cols-12 items-end gap-x-4 sm:mb-32">
         <div className="col-span-12 md:col-span-8">
-          <p className="eyebrow mb-6 text-stone">Portfolio</p>
+          <p className="eyebrow mb-6 text-stone">Photos</p>
           <SplitReveal
             as="h2"
             text={["Selected ", { text: "work", className: "serif-accent" }]}

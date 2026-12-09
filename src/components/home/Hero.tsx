@@ -11,9 +11,10 @@ type HeroProps = {
   photo?: Photo;
   mobilePhoto?: Photo;
   caption?: string;
+  position?: string;
 };
 
-export function Hero({ photo, mobilePhoto, caption }: HeroProps) {
+export function Hero({ photo, mobilePhoto, caption, position = "50% 50%" }: HeroProps) {
   let picture = null;
   if (photo) {
     const desktop = getImageProps({ src: photo.src, width: photo.width, height: photo.height, alt: photo.alt, sizes: "100vw", quality: 90 }).props;
@@ -31,7 +32,7 @@ export function Hero({ photo, mobilePhoto, caption }: HeroProps) {
           fetchPriority="high"
           decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
-          style={{ backgroundImage: `url(${photo.blurDataURL})`, backgroundSize: "cover", backgroundPosition: "center" }}
+          style={{ backgroundImage: `url(${photo.blurDataURL})`, backgroundSize: "cover", backgroundPosition: "center", objectPosition: position }}
         />
       </picture>
     );
@@ -46,7 +47,7 @@ export function Hero({ photo, mobilePhoto, caption }: HeroProps) {
       <div className="relative z-10 flex h-full flex-col justify-end px-gutter pb-12 sm:pb-16">
         <FadeUp immediate delay={0.1}>
           <h1 className="display text-[clamp(2.25rem,5.5vw,4.5rem)]">
-            Photography by {site.photographer}<span className="serif-accent">.</span>
+            Car photography by {site.photographer}<span className="serif-accent">.</span>
           </h1>
         </FadeUp>
         <FadeUp immediate delay={0.25} className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 text-[1.0625rem]">

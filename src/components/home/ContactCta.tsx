@@ -6,10 +6,10 @@ export function ContactCta() {
   return (
     <section aria-labelledby="contact-cta" className="relative bg-ink px-gutter pb-10 pt-32 sm:pt-48">
       <p className="eyebrow mb-10 text-stone">Commissions and collaborations</p>
-      <Link href="/contact" className="group block" aria-label="Let's create something. Start an inquiry.">
+      <Link href="/contact" className="group block" aria-label="Book a shoot. Get in touch.">
         <SplitReveal
           as="h2"
-          text={["Let’s create ", { text: "something.", className: "serif-accent" }]}
+          text={["Book a ", { text: "shoot.", className: "serif-accent" }]}
           className="display text-[clamp(2.75rem,7vw,5.5rem)] transition-opacity duration-700 group-hover:opacity-80"
           stagger={0.08}
         />
@@ -17,7 +17,7 @@ export function ContactCta() {
       <FadeUp className="mt-14 grid grid-cols-12 gap-x-4 gap-y-6" delay={0.2}>
         <div className="col-span-12 sm:col-span-6 md:col-span-4">
           <Link href="/contact" className="group inline-flex items-center gap-4 border-b border-paper pb-2 text-[1.0625rem]">
-            Start an inquiry
+            Get in touch
             <span className="transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:translate-x-2">→</span>
           </Link>
         </div>

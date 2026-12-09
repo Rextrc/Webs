@@ -28,7 +28,7 @@ export const site = {
   brand: "OLIK",
   photographer: "Oliver Klein",
   /** Used for <title>, search results and link previews. */
-  description: "OLIK is the photographic practice of Oliver Klein. Selected work, projects and commissions.",
+  description: "Car photography in Miami by Oliver Klein.",
   instagram: {
     handle: "olik.visuals",
     url: "https://www.instagram.com/olik.visuals/",
@@ -49,6 +49,8 @@ export const site = {
 export const homepage = {
   /** Full-screen opening photograph. Landscape works best. Empty: first landscape photograph. */
   hero: "992-gt3-rs-wing-out/07",
+  /** CSS object-position for the hero crop on wide screens (x y). Keeps the subject centred. */
+  heroPosition: "50% 82%",
   /** Optional portrait crop of the hero for phones. Empty: uses `hero`. */
   heroMobile: "",
   /** Selected work grid, in order. 6 to 9 photographs read best. Empty: one cover per series. */
@@ -59,8 +61,8 @@ export const homepage = {
   introPhoto: "992-gt3-rs/08",
   /** Draft copy. Rewrite in your own voice. */
   intro: {
-    lead: "Car photography in Miami by Oliver Klein.",
-    body: "Rolling shots, static portraits and meets, shot on Sony Alpha.",
+    lead: "I shoot cars in Miami.",
+    body: "Rolling shots, static shoots and car meets.",
   },
 };
 
@@ -68,9 +70,9 @@ export const about = {
   headline: "Oliver Klein",
   /** Draft copy. Rewrite in your own voice; nothing here should be invented. */
   intro: [
-    "Oliver Klein is a car photographer based in Miami, working under the name OLIK.",
-    "Most of the work is rolling and static shoots with owners, plus car meets, shot on Sony Alpha.",
-    "Open to commissions and collaborations.",
+    "I'm Oliver Klein. I shoot cars in Miami.",
+    "Rolling shots, static shoots and car meets, all on a Sony Alpha.",
+    "Want your car shot? Send me a message.",
   ],
   /** Optional portrait of you. Empty: no portrait is shown. */
   portrait: "",

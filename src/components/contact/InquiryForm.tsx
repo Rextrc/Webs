@@ -190,7 +190,7 @@ export function InquiryForm({ shootTypes, budgets }: { shootTypes: string[]; bud
           rows={5}
           maxLength={LIMITS.message}
           className="field resize-none leading-snug"
-          placeholder="What you have in mind, timing, where it will be used."
+          placeholder="Which car, where, and when."
           data-lenis-prevent
           required
         />

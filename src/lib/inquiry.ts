@@ -25,7 +25,7 @@ export function validateInquiry(input: Partial<Record<keyof Inquiry, unknown>>) 
   if (!data.name) errors.name = "Please add your name.";
   if (!EMAIL.test(data.email)) errors.email = "Please add a valid email address.";
   if (!data.shootType) errors.shootType = "Please choose a type of shoot.";
-  if (data.message.length < 10) errors.message = "Tell me a little more about the project.";
+  if (data.message.length < 10) errors.message = "Add a few more details.";
   for (const [key, max] of Object.entries(LIMITS) as [keyof Inquiry, number][]) {
     if (data[key].length > max) errors[key] = `Please keep this under ${max} characters.`;
   }

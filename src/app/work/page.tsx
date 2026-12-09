@@ -9,7 +9,7 @@ import { allPhotos, allSeries, categories, getCover, projects, withContext } fro
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "The OLIK archive: photographs and series by Oliver Klein.",
+  description: "Car photos by Oliver Klein, Miami.",
   alternates: { canonical: abs("/work") },
 };
 
@@ -21,7 +21,7 @@ export default function WorkPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Archive"
+        eyebrow="Photos"
         title={["Work", { text: ".", className: "serif-accent text-stone" }]}
         aside={
           <p className="max-w-xs text-[0.9375rem] leading-relaxed text-stone">

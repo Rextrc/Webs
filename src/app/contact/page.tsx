@@ -17,14 +17,14 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Inquiries"
-        title={["Let’s create ", { text: "something.", className: "serif-accent" }]}
+        eyebrow="Contact"
+        title={["Book a ", { text: "shoot.", className: "serif-accent" }]}
       />
       <section className="grid grid-cols-12 gap-x-4 gap-y-20 px-gutter pb-32 sm:gap-x-6 sm:pb-48">
         <FadeUp className="col-span-12 md:col-span-4" delay={0.1}>
           <div className="space-y-10 md:sticky md:top-[calc(var(--nav-h)+2rem)]">
             <p className="max-w-sm text-[1.0625rem] leading-relaxed text-paper/75">
-              Tell me about the project: what you have in mind, where and when.
+              Tell me about your car and when you want to shoot.
             </p>
             <div>
               <p className="eyebrow mb-3 text-stone">Instagram</p>
