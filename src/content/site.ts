@@ -52,9 +52,9 @@ export const homepage = {
   /** Optional portrait crop of the hero for phones. Empty: uses `hero`. */
   heroMobile: "",
   /** Selected work grid, in order. 6 to 9 photographs read best. Empty: one cover per series. */
-  selectedWork: ["992-gt3-rs-wing-out/01","mclaren-miami/01","carrera-rs-vintage-porsche/01","corvette-z06/01","bmw-g80-m3-competition/01","992-gt3-rs/01","mclaren-570s/01","amg-c63-s-super-bowl-week/01","audi-rs-5/01"],
+  selectedWork: ["992-gt3-rs/08", "992-gt3-rs-wing-out/02", "992-gt3-rs-wing-out/07", "mclaren-miami/05", "mclaren-miami/01", "992-gt3-rs/09", "992-gt3-rs/06"],
   /** Series slugs shown as featured projects. Empty: the first four projects. */
-  featuredProjects: ["992-gt3-rs-wing-out","mclaren-miami","carrera-rs-vintage-porsche","corvette-z06","bmw-g80-m3-competition"],
+  featuredProjects: ["992-gt3-rs", "992-gt3-rs-wing-out", "mclaren-miami"],
   /** Photograph beside the introduction. Portrait works best. Empty: first portrait frame. */
   introPhoto: "992-gt3-rs/08",
   /** Draft copy. Rewrite in your own voice. */
