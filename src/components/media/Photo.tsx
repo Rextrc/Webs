@@ -57,7 +57,7 @@ export function Photo({
 
   return (
     <motion.div
-      className={`group/photo relative overflow-hidden ${mode === "cover" ? "h-full w-full" : "w-full"} ${className}`}
+      className={`group/photo relative overflow-hidden rounded-[14px] ${mode === "cover" ? "h-full w-full" : "w-full"} ${className}`}
       style={{ ...frameStyle, backgroundColor: photo?.color ?? "var(--color-ink-3)" }}
       initial={animateReveal ? { opacity: 0 } : false}
       whileInView={animateReveal ? { opacity: 1 } : undefined}

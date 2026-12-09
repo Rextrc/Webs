@@ -15,11 +15,11 @@ export function Intro({ photo }: { photo?: PhotoData }) {
       : [lead];
 
   return (
-    <section aria-labelledby="intro" className="bg-paper px-gutter py-28 text-ink sm:py-40">
+    <section aria-labelledby="intro" className="bg-ink px-gutter py-28 text-paper sm:py-40">
       <div className="grid grid-cols-12 gap-x-4 gap-y-16 sm:gap-x-6">
         <div className="col-span-12 flex flex-col justify-between md:col-span-7">
           <div>
-            <p id="intro" className="eyebrow mb-10 text-stone-2">
+            <p id="intro" className="eyebrow mb-10 text-stone">
               About
             </p>
             <SplitReveal
@@ -31,7 +31,7 @@ export function Intro({ photo }: { photo?: PhotoData }) {
           </div>
           <div className="mt-16 grid grid-cols-7 gap-x-4">
             <FadeUp className="col-span-7 sm:col-span-4 sm:col-start-4" delay={0.15}>
-              <p className="text-[1.0625rem] leading-relaxed text-ink/70">{body}</p>
+              <p className="text-[1.0625rem] leading-relaxed text-paper/70">{body}</p>
               <Link href="/about" className="eyebrow link-line mt-8 inline-block">
                 More about {site.brand} →
               </Link>

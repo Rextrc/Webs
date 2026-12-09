@@ -10,18 +10,23 @@ import { abs, site } from "@/content/site";
 import "./globals.css";
 
 const sans = localFont({
-  src: "../fonts/InterTight-Variable.woff2",
-  variable: "--font-inter-tight",
+  src: "../fonts/Inter-Variable.woff2",
+  variable: "--font-inter",
   weight: "100 900",
   display: "swap",
 });
 
-const serif = localFont({
-  src: [
-    { path: "../fonts/InstrumentSerif-Regular.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/InstrumentSerif-Italic.woff2", weight: "400", style: "italic" },
-  ],
-  variable: "--font-instrument-serif",
+const grotesk = localFont({
+  src: "../fonts/SpaceGrotesk-Variable.woff2",
+  variable: "--font-space-grotesk",
+  weight: "300 700",
+  display: "swap",
+});
+
+const mono = localFont({
+  src: "../fonts/JetBrainsMono-Variable.woff2",
+  variable: "--font-jetbrains-mono",
+  weight: "100 800",
   display: "swap",
 });
 
@@ -55,7 +60,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#000000",
+  themeColor: "#0a0a0a",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
@@ -73,7 +78,7 @@ const personJsonLd = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang={site.locale} className={`${sans.variable} ${serif.variable}`} suppressHydrationWarning>
+    <html lang={site.locale} className={`${sans.variable} ${grotesk.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"

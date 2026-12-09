@@ -67,7 +67,7 @@ export function Header() {
       >
         <div className="flex h-[var(--nav-h)] items-center justify-between px-gutter">
           <Link href="/" aria-label="OLIK, home" className="relative z-10 -m-2 block p-2">
-            <Wordmark className="h-3.5 w-auto" weight={10} />
+            <Wordmark className="text-[1.5rem]" />
           </Link>
 
           <nav aria-label="Primary" className="hidden md:block">

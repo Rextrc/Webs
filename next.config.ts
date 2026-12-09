@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/pic";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/pics";
 
 const nextConfig: NextConfig = {
   basePath,

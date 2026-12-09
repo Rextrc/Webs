@@ -46,7 +46,7 @@ export function Hero({ photo, mobilePhoto, caption }: HeroProps) {
       <div className="relative z-10 flex h-full flex-col justify-end px-gutter pb-12 sm:pb-16">
         <FadeUp immediate delay={0.1}>
           <h1 className="display text-[clamp(2.25rem,5.5vw,4.5rem)]">
-            Photography by {site.photographer}.
+            Photography by {site.photographer}<span className="serif-accent">.</span>
           </h1>
         </FadeUp>
         <FadeUp immediate delay={0.25} className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 text-[1.0625rem]">

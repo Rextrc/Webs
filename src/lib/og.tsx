@@ -1,7 +1,6 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { wordmarkGeometry } from "@/components/brand/Wordmark";
 import { site } from "@/content/site";
 import type { Photo } from "@/lib/library";
 
@@ -11,8 +10,8 @@ export const OG_SIZE = { width: 1200, height: 630 };
 export async function renderOgImage({ photo, title }: { photo?: Photo; title?: string }) {
   const root = process.cwd();
   const [sans, serif] = await Promise.all([
-    readFile(path.join(root, "src/assets/og/InterTight-Medium.woff")),
-    readFile(path.join(root, "src/assets/og/InstrumentSerif-Italic.woff")),
+    readFile(path.join(root, "src/assets/og/JetBrainsMono-Regular.woff")),
+    readFile(path.join(root, "src/assets/og/SpaceGrotesk-Bold.woff")),
   ]);
 
   let background: string | undefined;
@@ -29,8 +28,6 @@ export async function renderOgImage({ photo, title }: { photo?: Photo; title?: s
     }
   }
 
-  const g = wordmarkGeometry(7);
-  const markWidth = 520;
 
   return new ImageResponse(
     (
@@ -40,9 +37,9 @@ export async function renderOgImage({ photo, title }: { photo?: Photo; title?: s
           height: "100%",
           display: "flex",
           position: "relative",
-          backgroundColor: "#0a0a09",
+          backgroundColor: "#0a0a0a",
           color: "#edebe6",
-          fontFamily: "Inter Tight",
+          fontFamily: "JetBrains Mono",
         }}
       >
         {background && (
@@ -69,27 +66,18 @@ export async function renderOgImage({ photo, title }: { photo?: Photo; title?: s
             justifyContent: "space-between",
           }}
         >
-          <div style={{ display: "flex", justifyContent: "space-between", fontSize: 18, letterSpacing: 3, textTransform: "uppercase" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, letterSpacing: 2 }}>
             <span>Photography</span>
             <span>@{site.instagram.handle}</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
             {title && (
-              <div style={{ fontFamily: "Instrument Serif", fontStyle: "italic", fontSize: 64, lineHeight: 1 }}>{title}</div>
+              <div style={{ fontFamily: "Space Grotesk", fontWeight: 700, fontSize: 56, lineHeight: 1 }}>{title}</div>
             )}
-            <svg
-              width={markWidth}
-              height={(markWidth * 103) / g.width}
-              viewBox={`0 -1.5 ${g.width} 103`}
-              fill="#edebe6"
-              fillRule="evenodd"
-            >
-              <path d={g.o} />
-              <path d={g.l} />
-              <path d={g.i} />
-              <path d={g.k} />
-              <path d={g.chevron} />
-            </svg>
+            <div style={{ display: "flex", fontFamily: "Space Grotesk", fontWeight: 700, fontSize: 200, lineHeight: 1, letterSpacing: -8 }}>
+              <span>olik</span>
+              <span style={{ color: "#ff3333" }}>.</span>
+            </div>
             <div style={{ fontSize: 20, letterSpacing: 3, textTransform: "uppercase", opacity: 0.8 }}>
               {site.photographer}
             </div>
@@ -100,8 +88,8 @@ export async function renderOgImage({ photo, title }: { photo?: Photo; title?: s
     {
       ...OG_SIZE,
       fonts: [
-        { name: "Inter Tight", data: sans, weight: 500, style: "normal" },
-        { name: "Instrument Serif", data: serif, weight: 400, style: "italic" },
+        { name: "JetBrains Mono", data: sans, weight: 400, style: "normal" },
+        { name: "Space Grotesk", data: serif, weight: 700, style: "normal" },
       ],
     },
   );

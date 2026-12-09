@@ -9,7 +9,7 @@
  * always renders. Fill these in to take full control of the curation.
  */
 
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/pic";
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/pics";
 const ORIGIN = (
   process.env.NEXT_PUBLIC_SITE_ORIGIN ??
   (process.env.RAILWAY_PUBLIC_DOMAIN
@@ -36,7 +36,7 @@ export const site = {
   /** Optional public email shown on the contact page. Leave empty to hide it. */
   email: "",
   /**
-   * The site is served under a sub-path of the domain, https://olik.app/pic.
+   * The site is served under a sub-path of the domain, https://olik.app/pics.
    * Set NEXT_PUBLIC_BASE_PATH="" to serve from the root instead.
    * NEXT_PUBLIC_SITE_ORIGIN is the bare domain, e.g. https://olik.app.
    */

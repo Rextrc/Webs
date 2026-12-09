@@ -98,7 +98,7 @@ export function InquiryForm({ shootTypes, budgets }: { shootTypes: string[]; bud
 
   const error = (key: keyof Inquiry) =>
     errors[key] ? (
-      <p id={`${id}-${key}-error`} className="mt-2 text-[0.8125rem] text-[#c9b2a6]">
+      <p id={`${id}-${key}-error`} className="mt-2 text-[0.8125rem] text-accent">
         {errors[key]}
       </p>
     ) : null;
@@ -172,8 +172,8 @@ export function InquiryForm({ shootTypes, budgets }: { shootTypes: string[]; bud
                 role="radio"
                 aria-checked={active}
                 onClick={() => setValues((v) => ({ ...v, budget: active ? "" : b }))}
-                className={`border px-4 py-2.5 text-[0.875rem] tracking-[-0.005em] transition-colors duration-500 ${
-                  active ? "border-paper bg-paper text-ink" : "border-line text-paper/80 hover:border-paper/60"
+                className={`rounded-full border px-4 py-2.5 text-[0.875rem] tracking-[-0.005em] transition-colors duration-500 ${
+                  active ? "border-accent bg-accent/15 text-paper" : "border-line text-paper/80 hover:border-paper/60"
                 }`}
               >
                 {b}
@@ -204,7 +204,7 @@ export function InquiryForm({ shootTypes, budgets }: { shootTypes: string[]; bud
       </div>
 
       <div className="col-span-2 flex flex-col-reverse items-start justify-between gap-8 sm:flex-row sm:items-center">
-        <div aria-live="polite" className="min-h-[1.5rem] max-w-md text-[0.9375rem] leading-relaxed text-[#c9b2a6]">
+        <div aria-live="polite" className="min-h-[1.5rem] max-w-md text-[0.9375rem] leading-relaxed text-accent">
           <AnimatePresence mode="wait">
             {status.kind === "error" && (
               <motion.p key="error" role="alert" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
@@ -216,7 +216,7 @@ export function InquiryForm({ shootTypes, budgets }: { shootTypes: string[]; bud
         <button
           type="submit"
           disabled={status.kind === "sending"}
-          className="group inline-flex shrink-0 items-center gap-5 bg-paper px-7 py-4 text-[0.9375rem] text-ink transition-opacity disabled:opacity-60"
+          className="group inline-flex shrink-0 items-center gap-5 rounded-full bg-accent px-7 py-4 text-[0.9375rem] font-medium text-white transition-opacity hover:opacity-90 disabled:opacity-60"
         >
           {status.kind === "sending" ? "Sending" : "Send inquiry"}
           <span className="transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:translate-x-1.5" aria-hidden>
