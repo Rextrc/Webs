@@ -48,7 +48,7 @@ export const site = {
 
 export const homepage = {
   /** Full-screen opening photograph. Landscape works best. Empty: first landscape photograph. */
-  hero: "992-gt3-rs-wing-out/01",
+  hero: "992-gt3-rs-wing-out/07",
   /** Optional portrait crop of the hero for phones. Empty: uses `hero`. */
   heroMobile: "",
   /** Selected work grid, in order. 6 to 9 photographs read best. Empty: one cover per series. */
@@ -56,7 +56,7 @@ export const homepage = {
   /** Series slugs shown as featured projects. Empty: the first four projects. */
   featuredProjects: ["992-gt3-rs-wing-out","mclaren-miami","carrera-rs-vintage-porsche","corvette-z06","bmw-g80-m3-competition"],
   /** Photograph beside the introduction. Portrait works best. Empty: first portrait frame. */
-  introPhoto: "992-gt3-rs/01",
+  introPhoto: "992-gt3-rs/08",
   /** Draft copy. Rewrite in your own voice. */
   intro: {
     lead: "Car photography in Miami by Oliver Klein.",

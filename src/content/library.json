@@ -127,7 +127,7 @@
       "summary": "",
       "order": 1,
       "project": true,
-      "cover": "992-gt3-rs-wing-out/01",
+      "cover": "992-gt3-rs-wing-out/02",
       "photos": [
         {
           "id": "992-gt3-rs-wing-out/01",
@@ -204,6 +204,19 @@
           "color": "#f8f8f8",
           "bytes": 397644,
           "alt": "992 GT3 RS, Wing Out, photograph 6",
+          "caption": "",
+          "category": "Porsche"
+        },
+        {
+          "id": "992-gt3-rs-wing-out/07",
+          "series": "992-gt3-rs-wing-out",
+          "src": "/photos/992-gt3-rs-wing-out/07.jpg",
+          "width": 1440,
+          "height": 1800,
+          "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBACdASoTABgAPtFUokuoJKMhsAgBABoJaACxHxgCnmR9pwvLGpfVE1cX8HWAAP38S5DWzUqJs0914i6EsIKW+YFdjBA/ejvM2bdRYbrVAZJXS87tt45GNvemUtGCw6+Ziuh7ItqZM0AjEbiCNFolsi+rX2W4hhx4xec0x0drWUHJDTgsw87T517wAGoSv6J0TpfAKaWXxBxQMlXMJpn8Dn9bruSnJ8AWX/QNJzGvtOVkBemQAA==",
+          "color": "#c8d8d8",
+          "bytes": 183047,
+          "alt": "992 GT3 RS, Wing Out, photograph 7",
           "caption": "",
           "category": "Porsche"
         }
@@ -1323,7 +1336,7 @@
       "summary": "",
       "order": 11,
       "project": true,
-      "cover": "992-gt3-rs/01",
+      "cover": "992-gt3-rs/08",
       "photos": [
         {
           "id": "992-gt3-rs/01",
@@ -1426,6 +1439,19 @@
           "color": "#383838",
           "bytes": 198290,
           "alt": "992 GT3 RS, photograph 8",
+          "caption": "",
+          "category": "Porsche"
+        },
+        {
+          "id": "992-gt3-rs/09",
+          "series": "992-gt3-rs",
+          "src": "/photos/992-gt3-rs/09.jpg",
+          "width": 1440,
+          "height": 1800,
+          "blurDataURL": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoTABgAPtFaqU2oJSQiKAqpABoJZgDNwBDljlcFHXZVAfIQ6/uO1O+C3IAMgAD+9hLx452xOSXF6uU+O6ElBYoKpj6Ead5HHebxuePhwXbzeE4olScVr9cuDd4Qv9AGQcj8IDaUUlm+4BlgV3RJR+qFxydaAF5E6wBd87PxMChbC3HTQa939EhoEhHGzjKu/E0TzPW039fbVjX+YWjDK5gq3TxxBUXEWRPC3d0gZ3iPCbMAAAA=",
+          "color": "#f8f8f8",
+          "bytes": 212548,
+          "alt": "992 GT3 RS, photograph 9",
           "caption": "",
           "category": "Porsche"
         }
