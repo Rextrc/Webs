@@ -61,23 +61,22 @@ export function Header() {
         Skip to content
       </a>
       <motion.header
-        className="fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference"
-        animate={{ y: hidden && !open ? "-100%" : "0%" }}
+        className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/70 text-paper backdrop-blur-xl backdrop-saturate-150"
+        animate={{ y: "0%" }}
         transition={{ duration: 0.7, ease: EASE_OUT_EXPO }}
       >
         <div className="flex h-[var(--nav-h)] items-center justify-between px-gutter">
           <Link href="/" aria-label="OLIK, home" className="relative z-10 -m-2 block p-2">
-            <Wordmark className="h-[0.9rem] w-auto sm:h-4" weight={10} />
+            <Wordmark className="h-3.5 w-auto" weight={10} />
           </Link>
 
           <nav aria-label="Primary" className="hidden md:block">
-            <ul className="flex items-center gap-10">
-              {NAV.map((item, i) => (
+            <ul className="flex items-center gap-8">
+              {NAV.map((item) => (
                 <li key={item.href} className="flex items-baseline gap-2">
-                  <span className="eyebrow text-[0.625rem] text-stone">0{i + 1}</span>
                   <Link
                     href={item.href}
-                    className="link-line text-[0.8125rem] tracking-[0.02em]"
+                    className="link-line text-[0.875rem]"
                     aria-current={isActive(item.href) ? "page" : undefined}
                   >
                     {item.label}
@@ -134,12 +133,12 @@ export function Header() {
                       animate={{ y: "0%" }}
                       exit={{ y: "-110%" }}
                       transition={{ duration: 0.9, ease: EASE_OUT_EXPO, delay: 0.25 + i * 0.07 }}
-                      className="flex items-baseline gap-4"
+                      className="flex items-baseline"
                     >
-                      <span className="eyebrow w-6 text-stone">0{i + 1}</span>
+                      
                       <Link
                         href={item.href}
-                        className="display text-[clamp(3.25rem,17vw,6rem)]"
+                        className="display text-[clamp(2.25rem,10vw,3.25rem)]"
                         aria-current={pathname === item.href ? "page" : undefined}
                         onClick={() => item.href === pathname && setOpen(false)}
                       >

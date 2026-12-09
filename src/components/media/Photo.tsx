@@ -59,18 +59,18 @@ export function Photo({
     <motion.div
       className={`group/photo relative overflow-hidden ${mode === "cover" ? "h-full w-full" : "w-full"} ${className}`}
       style={{ ...frameStyle, backgroundColor: photo?.color ?? "var(--color-ink-3)" }}
-      initial={animateReveal ? { clipPath: "inset(12% 6% 12% 6%)", opacity: 0 } : false}
-      whileInView={animateReveal ? { clipPath: "inset(0% 0% 0% 0%)", opacity: 1 } : undefined}
+      initial={animateReveal ? { opacity: 0 } : false}
+      whileInView={animateReveal ? { opacity: 1 } : undefined}
       viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-      transition={{ duration: reduced ? 0 : 1.4, ease: EASE_OUT_EXPO }}
+      transition={{ duration: reduced ? 0 : 0.8, ease: EASE_OUT_EXPO }}
     >
       {photo ? (
         <motion.div
           className="absolute inset-0"
-          initial={animateReveal ? { scale: 1.18 } : false}
+          initial={animateReveal ? { scale: 1.03 } : false}
           whileInView={animateReveal ? { scale: 1 } : undefined}
           viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-          transition={{ duration: reduced ? 0 : 1.8, ease: EASE_OUT_EXPO }}
+          transition={{ duration: reduced ? 0 : 1.0, ease: EASE_OUT_EXPO }}
         >
           <Image
             src={photo.src}
@@ -84,7 +84,7 @@ export function Photo({
             onLoad={() => setLoaded(true)}
             draggable={false}
             className={`object-cover transition-[transform,opacity,filter] duration-[1400ms] ease-[var(--ease-out-expo)] ${
-              hover ? "group-hover/photo:scale-[1.045]" : ""
+              hover ? "group-hover/photo:scale-[1.02]" : ""
             } ${loaded ? "opacity-100 blur-0" : "opacity-90 blur-[2px]"} ${imageClassName}`}
           />
         </motion.div>

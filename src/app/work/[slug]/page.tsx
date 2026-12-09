@@ -71,7 +71,7 @@ export default async function ProjectPage({ params }: Props) {
             immediate
             delay={0.35}
             text={series.title}
-            className="display max-w-[14ch] text-[clamp(3.5rem,12vw,12.5rem)]"
+            className="display max-w-[14ch] text-[clamp(2.75rem,7vw,5.5rem)]"
           />
         </div>
       </header>
@@ -103,7 +103,7 @@ export default async function ProjectPage({ params }: Props) {
           <Link href={`/work/${next.slug}`} className="group grid grid-cols-12 items-end gap-x-4 gap-y-8">
             <div className="col-span-12 md:col-span-7">
               <p className="eyebrow mb-6 text-stone">Next project</p>
-              <p className="display text-[clamp(3rem,10vw,10rem)] transition-transform duration-1000 ease-[var(--ease-out-expo)] group-hover:translate-x-3">
+              <p className="display text-[clamp(2rem,5vw,4rem)] transition-transform duration-1000 ease-[var(--ease-out-expo)] group-hover:translate-x-3">
                 {next.title}
                 <span className="serif-accent text-stone"> →</span>
               </p>

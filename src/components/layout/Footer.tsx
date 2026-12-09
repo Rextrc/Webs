@@ -1,4 +1,3 @@
-import { Wordmark } from "@/components/brand/Wordmark";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { Link } from "@/components/providers/TransitionProvider";
 import { site } from "@/content/site";
@@ -6,7 +5,7 @@ import { site } from "@/content/site";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="relative overflow-hidden bg-ink px-gutter pt-24 text-paper sm:pt-32">
+    <footer className="relative overflow-hidden bg-ink px-gutter pt-20 text-paper sm:pt-28">
       <div className="grid grid-cols-2 gap-y-10 border-t border-line pt-8 md:grid-cols-12">
         <div className="col-span-2 md:col-span-5">
           <p className="eyebrow mb-4 text-stone">Follow</p>
@@ -32,11 +31,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mt-20 sm:mt-28">
-        <Wordmark className="h-auto w-full text-paper" weight={6} aria-hidden title="" />
-      </div>
-
-      <div className="flex flex-col gap-2 py-6 text-stone sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-16 flex flex-col gap-2 py-6 text-stone sm:flex-row sm:items-center sm:justify-between">
         <p className="eyebrow">© {year} {site.brand}. All photographs by {site.photographer}.</p>
         <p className="eyebrow">All rights reserved</p>
       </div>

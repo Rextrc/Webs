@@ -25,7 +25,7 @@ export function Intro({ photo }: { photo?: PhotoData }) {
             <SplitReveal
               as="p"
               text={segments}
-              className="text-[clamp(2.25rem,5.4vw,5.5rem)] font-normal leading-[0.98] tracking-[-0.04em]"
+              className="text-[clamp(1.75rem,3.4vw,3rem)] font-normal leading-[0.98] tracking-[-0.04em]"
               stagger={0.035}
             />
           </div>

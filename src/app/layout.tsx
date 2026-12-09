@@ -3,7 +3,6 @@ import localFont from "next/font/local";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { Loader } from "@/components/layout/Loader";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { MotionPreferences } from "@/components/providers/MotionPreferences";
 import { TransitionProvider } from "@/components/providers/TransitionProvider";
@@ -56,14 +55,11 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0a09",
+  themeColor: "#000000",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
 };
-
-// Runs before first paint: skip the intro loader for the rest of the session.
-const introScript = `try{if(sessionStorage.getItem("olik:intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.intro="seen"}catch(e){}`;
 
 const personJsonLd = {
   "@context": "https://schema.org",
@@ -79,11 +75,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang={site.locale} className={`${sans.variable} ${serif.variable}`} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: introScript }} />
-        <style>{`html[data-intro="seen"] .olik-loader{display:none}`}</style>
-        <noscript>
-          <style>{`.olik-loader{display:none!important}`}</style>
-        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c") }}
@@ -93,7 +84,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <MotionPreferences>
           <TransitionProvider>
             <SmoothScroll>
-              <Loader />
               <Header />
               <main id="main" tabIndex={-1} className="outline-none">
                 {children}
@@ -102,7 +92,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             </SmoothScroll>
           </TransitionProvider>
         </MotionPreferences>
-        <div className="grain" aria-hidden />
       </body>
     </html>
   );

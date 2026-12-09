@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <section className="flex min-h-[100svh] flex-col justify-end px-gutter pb-16 pt-[var(--nav-h)]">
       <p className="eyebrow mb-8 text-stone">404</p>
-      <h1 className="display text-[clamp(4rem,14vw,14rem)]">
+      <h1 className="display text-[clamp(2.75rem,7vw,5rem)]">
         Out of <span className="serif-accent">frame.</span>
       </h1>
       <div className="mt-12 flex gap-10">

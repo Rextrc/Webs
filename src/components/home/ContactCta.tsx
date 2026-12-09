@@ -10,7 +10,7 @@ export function ContactCta() {
         <SplitReveal
           as="h2"
           text={["Let’s create ", { text: "something.", className: "serif-accent" }]}
-          className="display text-[clamp(3.75rem,13.5vw,15rem)] transition-opacity duration-700 group-hover:opacity-80"
+          className="display text-[clamp(2.75rem,7vw,5.5rem)] transition-opacity duration-700 group-hover:opacity-80"
           stagger={0.08}
         />
       </Link>

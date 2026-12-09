@@ -54,11 +54,11 @@ export function SelectedWork({ items }: { items: LightboxItem[] }) {
     <section aria-labelledby="selected-work" className="relative bg-ink px-gutter pb-32 pt-28 sm:pb-48 sm:pt-40">
       <header className="mb-20 grid grid-cols-12 items-end gap-x-4 sm:mb-32">
         <div className="col-span-12 md:col-span-8">
-          <p className="eyebrow mb-6 text-stone">( {pad(items.length || SLOT_COUNT)} ) Plates</p>
+          <p className="eyebrow mb-6 text-stone">Portfolio</p>
           <SplitReveal
             as="h2"
             text={["Selected ", { text: "work", className: "serif-accent" }]}
-            className="display text-[clamp(3.5rem,11vw,11rem)]"
+            className="display text-[clamp(2.5rem,6vw,4.5rem)]"
           />
         </div>
         <FadeUp className="col-span-12 mt-8 md:col-span-3 md:col-start-10 md:mt-0" delay={0.2}>

@@ -18,7 +18,7 @@ export function PageHeader({
         <FadeUp immediate delay={0.25}>
           <p className="eyebrow mb-8 text-stone">{eyebrow}</p>
         </FadeUp>
-        <SplitReveal as="h1" immediate delay={0.3} text={title} className="display text-[clamp(4rem,15vw,15.5rem)]" />
+        <SplitReveal as="h1" immediate delay={0.3} text={title} className="display text-[clamp(2.75rem,7vw,5.5rem)]" />
       </div>
       {aside && (
         <FadeUp immediate delay={0.6} className="col-span-12 md:col-span-3">

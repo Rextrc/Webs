@@ -34,10 +34,11 @@ type SplitRevealProps = {
 };
 
 const word: Variants = {
-  hidden: { y: "108%" },
+  hidden: { opacity: 0, y: 10 },
   visible: ({ delay, reduced }: { delay: number; reduced: boolean }) => ({
-    y: "0%",
-    transition: reduced ? { duration: 0 } : { duration: 1.1, ease: EASE_OUT_EXPO, delay },
+    opacity: 1,
+    y: 0,
+    transition: reduced ? { duration: 0 } : { duration: 0.7, ease: EASE_OUT_EXPO, delay },
   }),
 };
 
@@ -47,7 +48,7 @@ export function SplitReveal({
   as: Tag = "p",
   className = "",
   delay = 0,
-  stagger = 0.06,
+  stagger = 0.012,
   immediate = false,
   play = true,
 }: SplitRevealProps) {
@@ -107,7 +108,7 @@ type FadeProps = {
   immediate?: boolean;
 };
 
-export function FadeUp({ children, className, delay = 0, y = 24, as: Tag = "div", play = true, immediate = false }: FadeProps) {
+export function FadeUp({ children, className, delay = 0, y = 12, as: Tag = "div", play = true, immediate = false }: FadeProps) {
   const reduced = useReducedMotion();
   const MotionTag = MOTION[Tag];
   const target = { opacity: 1, y: 0 };
@@ -118,7 +119,7 @@ export function FadeUp({ children, className, delay = 0, y = 24, as: Tag = "div"
       {...(immediate
         ? { animate: play ? target : undefined }
         : { whileInView: play ? target : undefined, viewport: { once: true, margin: "0px 0px -10% 0px" } })}
-      transition={reduced ? { duration: 0 } : { duration: 1.2, ease: EASE_OUT_EXPO, delay }}
+      transition={reduced ? { duration: 0 } : { duration: 0.8, ease: EASE_OUT_EXPO, delay }}
     >
       {children}
     </MotionTag>

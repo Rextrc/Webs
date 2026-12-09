@@ -46,7 +46,7 @@ export default function WorkPage() {
       {projects.length > 0 && (
         <section aria-labelledby="series" className="border-t border-line px-gutter pb-16 pt-24 sm:pt-32">
           <div className="mb-14 flex items-end justify-between">
-            <h2 id="series" className="display text-[clamp(2.75rem,7vw,7rem)]">
+            <h2 id="series" className="display text-[clamp(2rem,4vw,3rem)]">
               Series
             </h2>
             <span className="eyebrow text-stone">{pad(projects.length)}</span>
