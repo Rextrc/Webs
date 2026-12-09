@@ -1,4 +1,3 @@
-import { Link } from "@/components/providers/TransitionProvider";
 import { site } from "@/content/site";
 
 export function ContactCta() {
